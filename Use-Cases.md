@@ -97,37 +97,37 @@
 | Exceptions | |
 | Related Artifacts | 01.06.01 |
 
-Top(#navigate-this-page)
+[Top](#navigate-this-page)
 ***
 
 # Friends
 
-Top(#navigate-this-page)
+[Top](#navigate-this-page)
 ***
 
 # Browse/Search Inventories of Friends
 
-Top(#navigate-this-page)
+[Top](#navigate-this-page)
 ***
 
 # Trade with Friends
 
-Top(#navigate-this-page)
+[Top](#navigate-this-page)
 ***
 
 # Photographs of Items
 
-Top(#navigate-this-page)
+[Top](#navigate-this-page)
 ***
 
 # Offline Behaviour
 
-Top(#navigate-this-page)
+[Top](#navigate-this-page)
 ***
 
 # Configuration
 
-Top(#navigate-this-page)
+[Top](#navigate-this-page)
 ***
 
 # Account
@@ -171,7 +171,7 @@ Top(#navigate-this-page)
 | Includes | Login |
 | Related Artifacts | 11.03.01 |
 
-Top(#navigate-this-page)
+[Top](#navigate-this-page)
 ***
 
 
