@@ -279,6 +279,43 @@ Owner selects on the unclear photograph</li><li>System prompts owner whether he 
 ***
 
 # Offline Behaviour
+| 09.01.01 | |
+|---|---|
+| Use Case Name | <b>MakeInventoryItemsOffline</b> |
+| Participating Actors | Owner |
+| Goal | Owner creates inventory items while offline, and pushes application and expenses information online once he gets connectivity |
+| Trigger | Owner chooses to add a new item to inventory |
+| Precondition | Owner has a new item to create, but does not have a connectivity in his phone |
+| Postcondition | On success, item is added automatically while owner gets connectivity |
+| Basic Flow | <ol><li>System prompts the owner with item detail prompts (implements AddItemToInventory)</li><li>Owner enters the information and submits it to the system</li><li>System saves the information and adds it to the owner’s inventory once the owner is reconnected</li></ol> |
+| Exceptions | |
+| Extends | AddItemToInventory |
+| Related Artifacts | 09.01.01 |
+
+| 09.02.01 | |
+|---|---|
+| Use Case Name | <b>MakeTradeOffline</b> |
+| Participating Actors | Borrower |
+| Goal | Borrower requests a trade offline and the system will send the request online once the borrower gets connected |
+| Trigger | Borrower chooses to make a trade while they are not connected |
+| Precondition | Borrower would like to make a trade request with a friend, borrower knows what item they would like from their friend, the borrower is not connected |
+| Postcondition | On success, the trade request is made once the borrower is online |
+| Basic Flow | <ol><li>System prompts the borrower for information regarding the trade request (implements OfferTradeWithFriends)</li><li>Borrower enters the information</li><li>System saves the information and sends the trade request when the borrower is online</li></ol> |
+| Exceptions | |
+| Extends | OfferTradeWithFriends |
+| Related Artifacts | 09.02.01 |
+
+| 09.03.01 | |
+|---|---|
+| Use Case Name | <b>BrowseFriendInventoryOffline</b> |
+| Participating Actors | Owner |
+| Goal | Owner is able to view friend inventories offline that have been previously viewed while online |
+| Trigger | Owner chooses to view a friend inventory |
+| Precondition | Owner has viewed the inventory before and the system has the inventory cached in its memory |
+| Postcondition | On success, the owner sees their friend’s inventory list |
+| Basic Flow | <ol><li>System displays saved friend inventory<li></ol> |
+| Exceptions | |
+| Related Artifacts | 09.03.01 |
 
 [Top](#navigate-this-page)
 ***
@@ -342,6 +379,5 @@ Owner selects on the unclear photograph</li><li>System prompts owner whether he 
 
 [Top](#navigate-this-page)
 ***
-
 
 
