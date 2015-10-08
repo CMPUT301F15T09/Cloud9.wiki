@@ -1,4 +1,4 @@
-# Use Case Specifications: Inventory
+# Use Case Specifications
 
 ## Inventory
 
