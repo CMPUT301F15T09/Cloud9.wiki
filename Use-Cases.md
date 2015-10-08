@@ -1,12 +1,12 @@
 ### Navigate this page:
-1. [UC-Inventory](#Inventory)
-2. [UC-Friends](#Friends)
-3. [UC-Browse/Search Inventories of Friends](#Browse/Search-Inventories-of-Friends)
-4. [UC-Trade with Friends](#Trade-with-Friends)
-5. [UC-Photographs of Items](#Photographs-of-Items)
-6. [UC-Offline Behaviour](#Offline-Behaviour)
-7. [UC-Configuration](#Configuration)
-8. [UC-Account](#Account)
+1. [UC-Inventory](#inventory)
+2. [UC-Friends](#friends)
+3. [UC-Browse/Search Inventories of Friends](#browsesearch-inventories-of-friends)
+4. [UC-Trade with Friends](#trade-with-Friends)
+5. [UC-Photographs of Items](#photographs-of-items)
+6. [UC-Offline Behaviour](#offline-behaviour)
+7. [UC-Configuration](#configuration)
+8. [UC-Account](#account)
 
 # Inventory
 # Friends
@@ -15,4 +15,4 @@
 # Photographs of Items
 # Offline Behaviour
 # Configuration
-### Account [Account] ##
+# Account
