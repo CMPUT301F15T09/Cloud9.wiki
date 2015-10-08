@@ -11,7 +11,7 @@
 # Inventory
 |01.01.01| |
 |---|---|
-| Use Case Name | AddItemToInventory |
+| Use Case Name | <b>AddItemToInventory</b> |
 | Participating Actors | Owner |
 | Goal | Owner adds a new item to his inventory |
 | Trigger | Owner wants to add a new item to inventory|
@@ -24,7 +24,7 @@
 
 |01.01.01 / 01.04.01| |
 |---|---|
-| Use Case Name | EditInventoryItem |
+| Use Case Name | <b>EditInventoryItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner changes the inventory item information |
 | Trigger | Owner wants to make some changes to the item in his inventory|
@@ -37,7 +37,7 @@
 
 |01.01.01 / 01.05.01| |
 |---|---|
-| Use Case Name | RemoveInventoryItem |
+| Use Case Name | <b>RemoveInventoryItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner deletes the inventory item |
 | Trigger | Owner chooses to remove an item from their inventory |
@@ -50,7 +50,7 @@
 
 |01.02.01| |
 |---|---|
-| Use Case Name | ViewInventory |
+| Use Case Name | <b>ViewInventory</b> |
 | Participating Actors | Owner |
 | Goal | Owner views their inventory and its details |
 | Trigger | Owner chooses the Inventory option |
@@ -63,7 +63,7 @@
 
 |01.03.01| |
 |---|---|
-| Use Case Name | ViewItem |
+| Use Case Name | <b>ViewItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner views an inventory item and its details |
 | Trigger | Owner chooses a specific item from their inventory |
@@ -75,7 +75,7 @@
 
 |01.03.01 / 03.02.01| |
 |---|---|
-| Use Case Name | SetItemVisibility |
+| Use Case Name | <b>SetItemVisibility</b> |
 | Participating Actors | Owner |
 | Goal | Owner sets whether or not the item will be publicly displayed |
 | Trigger | Owner modifies or adds an item |
@@ -87,7 +87,7 @@
 
 |01.06.01| |
 |---|---|
-| Use Case Name | SetItemCategory |
+| Use Case Name | <b>SetItemCategory</b> |
 | Participating Actors | Owner |
 | Goal | Owner selects a category for an item |
 | Trigger | Owner modifies or adds an item |
@@ -101,11 +101,107 @@
 ***
 
 # Friends
+|02.01.01| |
+|---|---|
+| Use Case Name | <b>SearchUsername</b> |
+| Participating Actors | Owner |
+| Goal | Owner finds another user |
+| Trigger | Owner chooses the Search option |
+| Precondition |  Owner knows at least part of the username to be searched |
+| Postcondition | On success, a list of usernames matching the query is shown |
+| Basic Flow | <ol><li>System asks Owner for the username they want to search for.</li><li>Owner submits username.</li><li>System displays a list of matching users.</li></ol> |
+| Exceptions | &nbsp;&nbsp;3. If there are no users that match the query<br>&nbsp;&nbsp;3.1. System displays an error message<br>&nbsp;&nbsp;3.2. System returns to step 1|
+| Related Artifacts | 02.01.01 |
+
+|02.02.01| |
+|---|---|
+| Use Case Name | <b>AddFriend</b> |
+| Participating Actors | Owner, User |
+| Goal | Owner adds user to his friend list |
+| Trigger | Owner chooses the Add Friend option |
+| Precondition |  User exists |
+| Postcondition | On success, user is added to owner’s friend list |
+| Basic Flow | <ol><li>System sends a friend request to the user.</li><li>System prompts user to respond to the friend request.</li><li>User chooses to accept.</li><li>System adds both users onto their respective friend lists.</li></ol> |
+| Exceptions | &nbsp;&nbsp;3. If the user chooses to decline the request<br>&nbsp;&nbsp;3.1. The system removes the request from the user’s friend request list |
+| Related Artifacts | 02.02.01 |
+
+|02.03.01| |
+|---|---|
+| Use Case Name | <b>RemoveFriend</b> |
+| Participating Actors | Owner, User |
+| Goal | Owner deletes User from their friend list |
+| Trigger | Owner chooses the Remove Friend option |
+| Precondition |  User is in the owner's friend list |
+| Postcondition | On success, User is removed from Owner’s friend list |
+| Basic Flow | <ol><li>System prompts Owner to confirm the deletion.</li><li>Owner chooses to confirm removal.</li><li>System deletes User from Owner’s friend list and deletes Owner from User’s friend list.</li></ol> |
+| Exceptions | |
+| Related Artifacts | 02.03.01 |
+
+|02.04.01| |
+|---|---|
+| Use Case Name | <b>ViewPersonalProfile</b> |
+| Participating Actors | Owner or Borrower |
+| Goal | Owner or Borrower views their personal profile |
+| Trigger | Owner or borrower chooses the Profile option |
+| Precondition | Owner or Borrower has an account |
+| Postcondition | On success, Owner or Borrower’s profile is displayed |
+| Basic Flow | &nbsp;&nbsp;1. System displays the Owner or Borrower’s profile. |
+| Exceptions | |
+| Related Artifacts | 02.04.01 |
+
+|02.05.01| |
+|---|---|
+| Use Case Name | <b>ViewOtherProfile</b> |
+| Participating Actors | Owner or Borrower, User |
+| Goal | Owner or borrower views the profile of anyone that they knows of including friends |
+| Trigger | Owner or borrower chooses a name from a list of users |
+| Precondition | The owner or borrower can search for the user or has them on their friend list |
+| Postcondition | On success, User's profile is displayed |
+| Basic Flow | <ol><li>System prompts owner or borrower with a list of options (including “View Profile”).</li><li>Owner or borrower chooses to view the user’s profile.</li><li>System displays the user’s profile.</li></ol> |
+| Exceptions | |
+| Related Artifacts | 02.05.01 |
 
 [Top](#navigate-this-page)
 ***
 
 # Browse/Search Inventories of Friends
+|03.01.01| |
+|---|---|
+| Use Case Name | <b>SearchFriendInventory</b> |
+| Participating Actors | Borrower |
+| Goal | Borrower can browse the inventory of their friend |
+| Trigger | Borrower chooses the Search Inventory option |
+| Precondition |  Owner is friend of Borrower, Owner's inventory exists, and Owner shares some of their items |
+| Postcondition | On success, the owner's inventory information is displayed |
+| Basic Flow | &nbsp;&nbsp;1. System displays Owner’s inventory of items that are publicly shared. |
+| Exceptions | &nbsp;&nbsp;1. If no items are publicly shared or the owner does not have any items in their inventory<br>&nbsp;&nbsp;1.1 System displays an error message and returns to the owner's profile |
+| Related Artifacts | 03.01.01 |
+
+|03.01.02| |
+|---|---|
+| Use Case Name | <b>BrowseInventoryByCategory</b> |
+| Participating Actors | Borrower |
+| Goal | Borrower views a friend inventory by category |
+| Trigger | Borrower is viewing an inventory and chooses to search by category |
+| Precondition |  Owner is a friend of Borrower, Owner's inventory exists, and Owner shares some of their items |
+| Postcondition | On success, the friend inventory information is displayed by category |
+| Basic Flow | <ol><li>System prompts Borrower to choose a category from a list.</li><li>Borrower chooses a category.</li><li>System displays a list of items in that category.</li></ol> |
+| Exceptions | &nbsp;&nbsp;3. If the owner has no items that are publicly shared in that category<br>&nbsp;&nbsp;3.1 System displays an error message and returns to the inventory page |
+| Includes | SearchFriendInventory |
+| Related Artifacts | 03.01.02 |
+
+|03.01.03| |
+|---|---|
+| Use Case Name | <b>BrowseInventoryByTextQuery</b> |
+| Participating Actors | Borrower |
+| Goal | Borrower views a friend inventory after entering a textual query|
+| Trigger | Borrower is viewing an inventory and chooses to search by name |
+| Precondition |  Owner is a friend of Borrower, Owner's inventory exists, Owner shares some of their items, and Borrower knows part of the item name they want to search for |
+| Postcondition | On success, Borrower will view items in a friend inventory that matches the textual query |
+| Basic Flow | <ol><li>System prompts Borrower to enter a textual query.</li><li>Borrower submits a textual query.</li><li>System displays a list of items that matches the query.</li></ol> |
+| Exceptions | &nbsp;&nbsp;2. If the borrower does not enter any text<br>&nbsp;&nbsp;2.1 System displays an error message and returns to the inventory page<br>&nbsp;&nbsp;3. If the owner has no items that are publicly shared and matches the textual query<br>&nbsp;&nbsp;3.1 System displays an error message and returns to the inventory page |
+| Includes | SearchFriendInventory |
+| Related Artifacts | 03.01.03 |
 
 [Top](#navigate-this-page)
 ***
