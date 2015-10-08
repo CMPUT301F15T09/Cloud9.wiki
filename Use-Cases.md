@@ -212,6 +212,67 @@
 ***
 
 # Photographs of Items
+| 06.01.01 / 06.04.01 | |
+|---|---|
+| Use Case Name | <b>AttachItemPhotograph</b> |
+| Participating Actors | Owner |
+| Goal | Owner attaches photographs of items to the item |
+| Trigger | Owner has gallery and item photos on it |
+| Precondition | Owner wants to add or modify item |
+| Postcondition | On success, item photographs attached to the item |
+| Basic Flow |<ol><li>System prompts owner to attach photographs</li><li>Owner selects photography from gallery</li><li>System attached photography to the item</li></ol> |
+| Exceptions | |
+| Constraints | Image file to be under 65536 bytes in size |
+| Related Artifacts | 06.01.01, 06.04.01 |
+
+| 06.02.01 | |
+|---|---|
+| Use Case Name | <b>ViewItemPhotograph</b> |
+| Participating Actors | Owner |
+| Goal | Owner views the attached photographs of item |
+| Trigger | Owner views on item |
+| Precondition | Item has photographs attached |
+| Postcondition | On success, the photographs of the item displayed |
+| Basic Flow | <ol><li>Owner selects on item</li><li>System displays item information and its photographs</li></ol> |
+| Exceptions | |
+| Includes | DeleteItemPhotograph |
+| Related Artifacts | 06.02.01 |
+
+| 06.03.01 | |
+|---|---|
+| Use Case Name | <b>DeleteItemPhotograph</b> |
+| Participating Actors | Owner |
+| Goal | Owner deletes any attached photographs on an item |
+| Trigger | Item has unclear photographs attached |
+| Precondition | Item has photographs attached |
+| Postcondition | On success, item photographs removed from the attachment |
+| Basic Flow | <ol><li>System displays item information and its photographs</li>
+Owner selects on the unclear photograph</li><li>System prompts owner whether he wants to delete the photo</li><li>Owner agrees to delete the photo</li><li>System removes the photo from item</li></ol>
+| Exceptions | |
+| Related Artifacts | 06.03.01 |
+
+| 06.05.01 / 10.01.01 | |
+|---|---|
+| Use Case Name | <b>EnablePhotographDownload</b> |
+| Participating Actors | User |
+| Goal | User can see item photographs |
+| Trigger | User chooses the Setting option |
+| Precondition | Item has photos |
+| Postcondition | On success, item photographs displayed |
+| Basic Flow | <ol><li>User goes to his setting</li><li>System displays user’s setting</li><li>User enables the photograph download</li><li>System shows item photographs</li></ol> |
+| Exceptions | |
+| Related Artifacts | 06.05.01, 10.01.01 |
+
+| 06.05.01 / 10.01.01 | |
+| Use Case Name | <b>DisablePhotographDownload</b> |
+| Participating Actors | User |
+| Goal | User cannot see item photographs |
+| Trigger | User chooses the Setting option |
+| Precondition | Item has photos |
+| Postcondition | On success, item photographs will not be displayed |
+| Basic Flow | <ol><li>User goes to his setting</li><li>System displays user’s setting</li><li>User disables the photograph download</li><li>System does not show item photographs</li></ol> |
+| Exceptions | |
+| Related Artifacts | 06.05.01,  10.01.01 |
 
 [Top](#navigate-this-page)
 ***
@@ -222,6 +283,17 @@
 ***
 
 # Configuration
+| 10.02.01 | |
+|---|---|
+| Use Case Name | <b>EditProfile</b> | 
+| Participating Actors | User |
+| Goal | User changes their profile information |
+| Trigger | User chooses the Edit Profile option |
+| Precondition | User has an account, and user knows the information they want to change |
+| Postcondition | On success, the user’s profile information is changed |
+| Basic Flow |<ol><li>System displays user’s profile</li><li>User chooses to edit his profile</li><li>System prompts user to enter new information</li><li>User enters and submits new information</li><li>System makes a change for user profile</li></ol> |
+| Exceptions | &nbsp;&nbsp;4. If user does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the information<br>&nbsp;&nbsp;4.2. System returns to step 1. |
+| Related Artifacts | 10.02.01 |
 
 [Top](#navigate-this-page)
 ***
@@ -269,7 +341,6 @@
 
 [Top](#navigate-this-page)
 ***
-
 
 
 
