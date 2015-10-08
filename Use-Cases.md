@@ -7,7 +7,6 @@
 6. [UC-Offline Behaviour](#offline-behaviour)
 7. [UC-Configuration](#configuration)
 8. [UC-Account](#account)
-9. [UC-Diagram](#diagram)
 
 # Inventory
 |01.01.01| |
@@ -376,11 +375,6 @@
 | Exceptions | |
 | Includes | Login |
 | Related Artifacts | 11.03.01 |
-
-[Top](#navigate-this-page)
-***
-
-# Diagram
 
 [Top](#navigate-this-page)
 ***
