@@ -247,7 +247,7 @@
 | Precondition | Item has photographs attached |
 | Postcondition | On success, item photographs removed from the attachment |
 | Basic Flow | <ol><li>System displays item information and its photographs</li>
-Owner selects on the unclear photograph</li><li>System prompts owner whether he wants to delete the photo</li><li>Owner agrees to delete the photo</li><li>System removes the photo from item</li></ol>
+Owner selects on the unclear photograph</li><li>System prompts owner whether he wants to delete the photo</li><li>Owner agrees to delete the photo</li><li>System removes the photo from item</li></ol> |
 | Exceptions | |
 | Related Artifacts | 06.03.01 |
 
@@ -264,6 +264,7 @@ Owner selects on the unclear photograph</li><li>System prompts owner whether he 
 | Related Artifacts | 06.05.01, 10.01.01 |
 
 | 06.05.01 / 10.01.01 | |
+|---|---|
 | Use Case Name | <b>DisablePhotographDownload</b> |
 | Participating Actors | User |
 | Goal | User cannot see item photographs |
