@@ -2,7 +2,7 @@
 1. [UC-Inventory](#inventory)
 2. [UC-Friends](#friends)
 3. [UC-Browse/Search Inventories of Friends](#browsesearch-inventories-of-friends)
-4. [UC-Trade with Friends](#trade-with-Friends)
+4. [UC-Trade with Friends](#trade-with-friends)
 5. [UC-Photographs of Items](#photographs-of-items)
 6. [UC-Offline Behaviour](#offline-behaviour)
 7. [UC-Configuration](#configuration)
