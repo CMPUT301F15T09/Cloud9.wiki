@@ -246,8 +246,7 @@
 | Trigger | Item has unclear photographs attached |
 | Precondition | Item has photographs attached |
 | Postcondition | On success, item photographs removed from the attachment |
-| Basic Flow | <ol><li>System displays item information and its photographs</li>
-Owner selects on the unclear photograph</li><li>System prompts owner whether he wants to delete the photo</li><li>Owner agrees to delete the photo</li><li>System removes the photo from item</li></ol> |
+| Basic Flow | <ol><li>System displays item information and its photographs</li><li>Owner selects on the unclear photograph</li><li>System prompts owner whether he wants to delete the photo</li><li>Owner agrees to delete the photo</li><li>System removes the photo from item</li></ol> |
 | Exceptions | |
 | Related Artifacts | 06.03.01 |
 
@@ -313,7 +312,7 @@ Owner selects on the unclear photograph</li><li>System prompts owner whether he 
 | Trigger | Owner chooses to view a friend inventory |
 | Precondition | Owner has viewed the inventory before and the system has the inventory cached in its memory |
 | Postcondition | On success, the owner sees their friend’s inventory list |
-| Basic Flow | <ol><li>System displays saved friend inventory<li></ol> |
+| Basic Flow | <ol><li>System displays saved friend inventory</li></ol> |
 | Exceptions | |
 | Related Artifacts | 09.03.01 |
 
