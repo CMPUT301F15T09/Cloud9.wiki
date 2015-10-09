@@ -217,6 +217,7 @@
 | Postcondition | On success, the owner's inventory information is displayed |
 | Basic Flow | &nbsp;&nbsp;1. System displays Owner’s inventory of items that are publicly shared. |
 | Exceptions | &nbsp;&nbsp;1. If no items are publicly shared or the owner does not have any items in their inventory<br>&nbsp;&nbsp;1.1 System displays an error message and returns to the owner's profile |
+| Includes | BrowseInventoryByCategory, BrowseInventoryByTextQuery |
 | Related Artifacts | 03.01.01 |
 
 |17| |
@@ -229,7 +230,6 @@
 | Postcondition | On success, the friend inventory information is displayed by category |
 | Basic Flow | <ol><li>System prompts Borrower to choose a category from a list.</li><li>Borrower chooses a category.</li><li>System displays a list of items in that category.</li></ol> |
 | Exceptions | &nbsp;&nbsp;3. If the owner has no items that are publicly shared in that category<br>&nbsp;&nbsp;3.1 System displays an error message and returns to the inventory page |
-| Includes | SearchFriendInventory |
 | Related Artifacts | 03.01.02 |
 
 |18| |
@@ -242,7 +242,6 @@
 | Postcondition | On success, Borrower will view items in a friend inventory that matches the textual query |
 | Basic Flow | <ol><li>System prompts Borrower to enter a textual query.</li><li>Borrower submits a textual query.</li><li>System displays a list of items that matches the query.</li></ol> |
 | Exceptions | &nbsp;&nbsp;2. If the borrower does not enter any text<br>&nbsp;&nbsp;2.1 System displays an error message and returns to the inventory page<br>&nbsp;&nbsp;3. If the owner has no items that are publicly shared and matches the textual query<br>&nbsp;&nbsp;3.1 System displays an error message and returns to the inventory page |
-| Includes | SearchFriendInventory |
 | Related Artifacts | 03.01.03 |
 
 [Top](#navigate-this-page)
@@ -531,4 +530,3 @@
 
 [Top](#navigate-this-page)
 ***
-
