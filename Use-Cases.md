@@ -352,7 +352,7 @@
 | Postcondition | On success, Owner and Borrower get emails of trade information |
 | Basic Flow | <ol><li> System prompts owner to comment on how to continue the trade.</li><li> Owner submits comment.</li><li>System sends email to of trade details to Owner and Borrower.</li></ol> |
 | Exceptions |  |
-| Includes | |
+| Includes | AcceptTrade |
 | Related Artifacts | 03.07.01 |
 
 |27| |
