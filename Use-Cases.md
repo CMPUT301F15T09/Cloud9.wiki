@@ -308,12 +308,12 @@
 | Use Case Name | <b>OfferCounterTrade</b> |
 | Participating Actors | Owner |
 | Goal | Owner offers a counter trade initialized with the items of the suggested trade |
-| Trigger | Owner chooses to offer a counter trade |
+| Trigger | Owner chooses to decline a trade |
 | Precondition |  The trade exists |
 | Postcondition | The counter trade request is sent to Borrower |
-| Basic Flow | <ol><li>System prompts the owner to choose 0 or more items from the owner's inventory.</li><li> Owner selects the item(s) in their inventory that they want to trade.</li><li>System sends a counter trade to the borrower.</li><li>Borrower receives the counter trade notification.</li></ol> |
+| Basic Flow | <ol><li>System prompts the owner to make a counter trade.</li><li>Owner chooses to offer a counter trade.</li><li>System displays items from initial trade and prompts the owner to choose 0 or more items from the owner's inventory.</li><li> Owner selects the item(s) in their inventory that they want to trade.</li><li>System sends a counter trade to the borrower.</li><li>Borrower receives the counter trade notification.</li></ol> |
 | Exceptions | |
-| Includes | |
+| Includes | OfferTradeWithFriends, DeclineTrade |
 | Related Artifacts | 04.04.01 |
 
 |24| |
@@ -485,7 +485,7 @@
 | Trigger | Owner chooses to add a new item to their inventory |
 | Precondition | Owner has a new item to create, but does not have connectivity on their phone |
 | Postcondition | On success, item is added automatically once Owner gets connectivity |
-| Basic Flow | <ol><li>System prompts the owner with item detail prompts (implements AddItemToInventory).</li><li>Owner enters the information and submits it to the system.</li><li>System saves the information and adds it to the owner’s inventory once the owner is reconnected.</li></ol> |
+| Basic Flow | <ol><li>System prompts the owner with item detail prompts.</li><li>Owner enters the information and submits it to the system.</li><li>System saves the information and adds it to the owner’s inventory once the owner is reconnected.</li></ol> |
 | Exceptions | |
 | Includes | AddItemToInventory |
 | Related Artifacts | 09.01.01 |
@@ -498,7 +498,7 @@
 | Trigger | Borrower chooses to make a trade while they are not connected |
 | Precondition | Borrower would like to make a trade request with a friend, borrower knows what item they would like from their friend, and the borrower is not connected |
 | Postcondition | On success, the trade request is made once the borrower is online |
-| Basic Flow | <ol><li>System prompts the borrower for information regarding the trade request (implements OfferTradeWithFriends).</li><li>Borrower enters the information.</li><li>System saves the information and sends the trade request when the borrower is online.</li></ol> |
+| Basic Flow | <ol><li>System prompts the borrower for information regarding the trade request.</li><li>Borrower enters the information.</li><li>System saves the information and sends the trade request when the borrower is online.</li></ol> |
 | Exceptions | &nbsp;&nbsp;2. If the owner removes the item while the borrower is offline<br>&nbsp;&nbsp;2.1 System displays an error message to the borrower<br>&nbsp;&nbsp;2.2 System removes the trade from the borrow's pending trades |
 | Includes | OfferTradeWithFriends, DeleteTrade |
 | Related Artifacts | 09.02.01 |
