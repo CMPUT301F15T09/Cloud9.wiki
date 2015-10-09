@@ -1,3 +1,8 @@
+### Navigate this page:
+1. [RP-Project 3](#release-planning-for-project-3)
+2. [RP-Project 4](#release-planning-for-project-4)
+3. [RP-Project 5](#release-planning-for-project-5-full-prototype)
+
 ## Release planning for Project 3
 ----------------------------------
 **TA Feedback - Finish by Oct 18th 2015** - Take the feedback for Project Part 2 into consideration and make any tweaks and changes to it. Also implement the "surprise" change in requirements into our project planning. 
