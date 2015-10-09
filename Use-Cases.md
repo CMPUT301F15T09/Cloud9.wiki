@@ -46,7 +46,7 @@
 | Postcondition | User is logged out |
 | Basic Flow |<ol><li>System displays a logout prompt.</li><li>User chooses to logout from the application.</li><li>System logs the user out and sends user to login page.</li></ol>
 | Exceptions | |
-| Includes | Login |
+| Extends | Login |
 | Related Artifacts | 11.03.01 |
 
 [Top](#navigate-this-page)
