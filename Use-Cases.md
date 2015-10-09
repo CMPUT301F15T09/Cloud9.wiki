@@ -506,7 +506,7 @@
 | 38| |
 |---|---|
 | Use Case Name | <b>BrowseFriendInventoryOffline</b> |
-| Participating Actors | Owner |
+| Participating Actors | Borrower |
 | Goal | Owner is able to view friend inventories offline that have been previously viewed while online |
 | Trigger | Owner chooses to view a friend inventory |
 | Precondition | Owner has viewed the inventory before and the system has the inventory cached in its memory |
