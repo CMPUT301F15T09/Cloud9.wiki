@@ -1,5 +1,3 @@
-# Glossary
-
 #### User
 An individual who utilizes the TradeoGC app.
 
