@@ -434,7 +434,7 @@
 | Postcondition | On success, the photograph of the item is displayed |
 | Basic Flow | <ol><li>System displays the item's information and its photograph.</li></ol> |
 | Exceptions | |
-| Includes | DeleteItemPhotograph |
+| Extends | DeleteItemPhotograph |
 | Related Artifacts | 06.02.01 |
 
 | 33| |
