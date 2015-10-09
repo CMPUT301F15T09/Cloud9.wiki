@@ -18,6 +18,7 @@
 ## Browse/Search Inventories of Friends
 ![browse-search-use case diagram](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/uml/browse-friend-inventory-ucd.jpeg?raw=true)
 ## Trade with Friends
+![trades-use case diagram](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/uml/trades-ucd.jpeg?raw=true)
 ## Photographs of Items
 ![photographs-use case diagram](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/uml/photo-ucd.jpeg?raw=true)
 ## Offline Behaviour
