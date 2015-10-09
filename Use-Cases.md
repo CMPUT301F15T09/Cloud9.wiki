@@ -261,7 +261,7 @@
 | Postcondition | A trade request is sent to the owner |
 | Basic Flow | <ol><li>System prompts the borrower to choose 0 or more items from the borrower’s inventory.</li><li> Borrower selects the item(s) in their inventory that they want to trade.</li><li>System sends a trade request to Owner.</li></ol> |
 | Exceptions |  |
-| Includes | |
+| Includes | GetTradeNotification |
 | Related Artifacts | 04.01.01 |
 
 |20| |
@@ -306,7 +306,7 @@
 |23| |
 |---|---|
 | Use Case Name | <b>OfferCounterTrade</b> |
-| Participating Actors | Owner, Borrower|
+| Participating Actors | Owner |
 | Goal | Owner offers a counter trade initialized with the items of the suggested trade |
 | Trigger | Owner chooses to offer a counter trade |
 | Precondition |  The trade exists |
