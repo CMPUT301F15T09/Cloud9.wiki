@@ -32,7 +32,7 @@
 | Postcondition | User is logged into the system |
 | Basic Flow |<ol><li>System requests User to enter their username and password.</li><li>User enters and submits their username and password.</li><li>System validates the user information and logs user into the system.</li></ol> |
 | Exceptions | &nbsp;&nbsp;3. If username or password does not match<br>&nbsp;&nbsp;3.1. System displays an error message.<br>&nbsp;&nbsp;3.2. System returns to step 1. |
-| Extends | CreateAccount |
+| Extends | CreateAccount, Logout |
 | Related Artifacts | 11.02.01 |
 
 
@@ -46,7 +46,6 @@
 | Postcondition | User is logged out |
 | Basic Flow |<ol><li>System displays a logout prompt.</li><li>User chooses to logout from the application.</li><li>System logs the user out and sends user to login page.</li></ol>
 | Exceptions | |
-| Extends | Login |
 | Related Artifacts | 11.03.01 |
 
 [Top](#navigate-this-page)
