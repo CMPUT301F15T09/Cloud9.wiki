@@ -15,10 +15,10 @@
 | Participating Actors | Borrower, Owner |
 | Goal | Borrower or owner has an account |
 | Trigger | Borrower or owner chooses the Create New Account option |
-| Precondition | Borrower or owner has the application |
-| Postcondition | Borrower or owner has an account and becomes a user of the application |
-| Basic Flow | <ol><li>System prompts borrower or owner to enter username, password, and email address.</li><li>Borrower or owner enters and submits the information.</li><li>System saves user information and logs user into the system</li></ol> |
-| Exceptions | &nbsp;&nbsp;2. If borrower or owner leaves one of the information blank<br>&nbsp;&nbsp;2.1. System prompts error message.<br>&nbsp;&nbsp;2.2. System returns to step 1. |
+| Precondition | Borrower or Owner has the application |
+| Postcondition | Borrower or Owner has an account and becomes a user of the application |
+| Basic Flow | <ol><li>System prompts Borrower or Owner to enter a username, password, and email address.</li><li>Borrower or Owner enters and submits the information.</li><li>System saves user information and logs the user into the system.</li></ol> |
+| Exceptions | &nbsp;&nbsp;2. If Borrower or Owner leaves one of the information blank<br>&nbsp;&nbsp;2.1. System prompts error message<br>&nbsp;&nbsp;2.2. System returns to step . |
 | Constraints | Username is unique |
 | Related Artifacts | 11.01.01 |
 
@@ -28,9 +28,9 @@
 | Participating Actors | User |
 | Goal | User accesses the system |
 | Trigger | User requests to login | 
-| Precondition | User has account and is not logged into the system | 
+| Precondition | User has an account and is not logged into the system | 
 | Postcondition | User is logged into the system |
-| Basic Flow |<ol><li>System requests user to enter his username and password</li><li>User enters and submits his username and password</li><li>System validates user and logs user into the system</li></ol> |
+| Basic Flow |<ol><li>System requests User to enter their username and password.</li><li>User enters and submits their username and password.</li><li>System validates the user information and logs user into the system.</li></ol> |
 | Exceptions | &nbsp;&nbsp;3. If username or password does not match<br>&nbsp;&nbsp;3.1. System displays an error message.<br>&nbsp;&nbsp;3.2. System returns to step 1. |
 | Extends | CreateAccount |
 | Related Artifacts | 11.02.01 |
@@ -41,10 +41,10 @@
 | Use Case Name | <b>Logout</b> |
 | Participating Actors | User |
 | Goal | User is logged out from the application |
-| Trigger | User is done using the application |
+| Trigger | User is chooses to logout |
 | Precondition | User is logged in |
 | Postcondition | User is logged out |
-| Basic Flow |<ol><li>User chooses to Logout</li><li>System displays a logout prompt</li><li>User decided to logout from the application</li><li>System logs the user out and sends user to login page</li></ol>
+| Basic Flow |<ol><li>System displays a logout prompt.</li><li>User chooses to logout from the application.</li><li>System logs the user out and sends user to login page.</li></ol>
 | Exceptions | |
 | Includes | Login |
 | Related Artifacts | 11.03.01 |
@@ -57,7 +57,7 @@
 | Use Case Name | <b>AddItemToInventory</b> |
 | Participating Actors | Owner |
 | Goal | Owner adds a new item to his inventory |
-| Trigger | Owner wants to add a new item to inventory|
+| Trigger | Owner chooses to add a new item to the inventory |
 | Precondition | Owner enters the name, quantity, quality, category, visibility, and comments |
 | Postcondition | On success, new item is added to inventory |
 | Basic Flow | <ol><li>System prompts Owner to enter the name, quantity, quality, category, visibility, and comments.</li><li>Owner enters and submits item information.</li><li>System adds new item to Owner's inventory.</li></ol> |
@@ -70,8 +70,8 @@
 | Use Case Name | <b>EditInventoryItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner changes the inventory item information |
-| Trigger | Owner wants to make some changes to the item in his inventory|
-| Precondition |Owner knows the information to be modified |
+| Trigger | Owner chooses an item from the inventory to be edited |
+| Precondition | Owner knows the information to be modified |
 | Postcondition | On success, the new item information is updated |
 | Basic Flow | <ol><li>System displays item information.</li><li>Owner chooses which item information will be edited.</li><li>System prompts Owner to enter new information.</li><li>Owner enters and submits new information.</li><li>System changes the item information.</li></ol> |
 | Exceptions | &nbsp;&nbsp;4. If Owner does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the information<br>&nbsp;&nbsp;4.2. System returns to step 1|
@@ -83,10 +83,10 @@
 | Use Case Name | <b>RemoveInventoryItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner deletes the inventory item |
-| Trigger | Owner chooses to remove an item from their inventory |
+| Trigger | Owner chooses an item to be removed from the inventory |
 | Precondition | Owner knows the item to be deleted and it exists in the inventory |
 | Postcondition | On success, the list of inventory items are updated |
-| Basic Flow | <ol><li>System shows list of items from the owner’s inventory.</li><li>Owner chooses to remove the item from inventory.</li><li>System prompts the owner to confirm.</li><li>Owner chooses to confirm.</li><li>System removes the item from the owner’s inventory.</li></ol> |
+| Basic Flow | <ol><li>System displays the item's information.</li><li>Owner chooses to remove the item from inventory.</li><li>System prompts the owner to confirm.</li><li>Owner chooses to confirm.</li><li>System removes the item from the owner’s inventory.</li></ol> |
 | Exceptions | &nbsp;&nbsp;5. If the item is currently in a pending trade<br>&nbsp;&nbsp;5.1 The system declines the pending trade<br>&nbsp;&nbsp;5.2 The system removes the item from inventory|
 | Includes | DeclineTrade |
 | Related Artifacts | 01.01.01, 01.05.01 |
@@ -96,7 +96,7 @@
 | Use Case Name | <b>ViewInventory</b> |
 | Participating Actors | Owner |
 | Goal | Owner views their inventory and its details |
-| Trigger | Owner chooses the Inventory option |
+| Trigger | Owner chooses the Inventory option from their profile |
 | Precondition | There are items in the owner's inventory |
 | Postcondition | On success, Owner’s list of inventory items are displayed |
 | Basic Flow | &nbsp;&nbsp;1. System displays the list of items in Owner's inventory. |
@@ -121,7 +121,7 @@
 | Use Case Name | <b>SetItemVisibility</b> |
 | Participating Actors | Owner |
 | Goal | Owner sets whether or not the item will be publicly displayed |
-| Trigger | Owner modifies or adds an item |
+| Trigger | Owner chooses to modify or add an item |
 | Precondition |  Item exists in the inventory and Owner knows what the visibility should be set as|
 | Postcondition | On success, the item will be set to public or private |
 | Basic Flow | <ol><li>System prompts the owner to set the item visibility.</li><li>Owner selects one and saves it.</li><li>System updates the item’s visibility.</li></ol> |
@@ -133,7 +133,7 @@
 | Use Case Name | <b>SetItemCategory</b> |
 | Participating Actors | Owner |
 | Goal | Owner selects a category for an item |
-| Trigger | Owner modifies or adds an item |
+| Trigger | Owner chooses to modify or add an item |
 | Precondition |  Item exists in the inventory and the owner knows what category the item should be set as|
 | Postcondition | On success, the item will be in a category |
 | Basic Flow | <ol><li>System prompts the owner to set the item's category by choosing from ten options</li><li>Owner selects one and saves it.</li><li>System updates the item’s category.</li></ol> |
@@ -149,7 +149,7 @@
 | Use Case Name | <b>SearchUsername</b> |
 | Participating Actors | Owner |
 | Goal | Owner finds another user |
-| Trigger | Owner chooses the Search option |
+| Trigger | Owner chooses the Find Friend option |
 | Precondition |  Owner knows at least part of the username to be searched |
 | Postcondition | On success, a list of usernames matching the query is shown |
 | Basic Flow | <ol><li>System asks Owner for the username they want to search for.</li><li>Owner submits username.</li><li>System displays a list of matching users.</li></ol> |
@@ -160,11 +160,11 @@
 |---|---|
 | Use Case Name | <b>AddFriend</b> |
 | Participating Actors | Owner, User |
-| Goal | Owner adds user to his friend list |
+| Goal | Owner adds User to their friend list |
 | Trigger | Owner chooses the Add Friend option |
 | Precondition |  User exists |
-| Postcondition | On success, user is added to owner’s friend list |
-| Basic Flow | <ol><li>System sends a friend request to the user.</li><li>System prompts user to respond to the friend request.</li><li>User chooses to accept.</li><li>System adds both users onto their respective friend lists.</li></ol> |
+| Postcondition | On success, User is added to Owner’s friend list |
+| Basic Flow | <ol><li>System sends a friend request to the user.</li><li>System prompts User to respond to the friend request.</li><li>User chooses to accept.</li><li>System adds both users onto their respective friend lists.</li></ol> |
 | Exceptions | &nbsp;&nbsp;3. If the user chooses to decline the request<br>&nbsp;&nbsp;3.1. The system removes the request from the user’s friend request list |
 | Related Artifacts | 02.02.01 |
 
@@ -173,7 +173,7 @@
 | Use Case Name | <b>RemoveFriend</b> |
 | Participating Actors | Owner, User |
 | Goal | Owner deletes User from their friend list |
-| Trigger | Owner chooses the Remove Friend option |
+| Trigger | Owner chooses the Remove Friend option while viewing a friend's profile |
 | Precondition |  User is in the owner's friend list |
 | Postcondition | On success, User is removed from Owner’s friend list |
 | Basic Flow | <ol><li>System prompts Owner to confirm the deletion.</li><li>Owner chooses to confirm removal.</li><li>System deletes User from Owner’s friend list and deletes Owner from User’s friend list.</li></ol> |
@@ -196,7 +196,7 @@
 |---|---|
 | Use Case Name | <b>ViewOtherProfile</b> |
 | Participating Actors | Owner or Borrower, User |
-| Goal | Owner or borrower views the profile of anyone that they knows of including friends |
+| Goal | Owner or borrower views the profile of anyone they know of including friends |
 | Trigger | Owner or borrower chooses a name from a list of users |
 | Precondition | The owner or borrower can search for the user or has them on their friend list |
 | Postcondition | On success, User's profile is displayed |
@@ -213,8 +213,8 @@
 | Use Case Name | <b>SearchFriendInventory</b> |
 | Participating Actors | Borrower |
 | Goal | Borrower can browse the inventory of their friend |
-| Trigger | Borrower chooses the Search Inventory option |
-| Precondition |  Owner is friend of Borrower, Owner's inventory exists, and Owner shares some of their items |
+| Trigger | Borrower chooses the Inventory option when viewing a friend's profile |
+| Precondition |  Owner is a friend of Borrower, Owner's inventory exists, and Owner shares some of their items |
 | Postcondition | On success, the owner's inventory information is displayed |
 | Basic Flow | &nbsp;&nbsp;1. System displays Owner’s inventory of items that are publicly shared. |
 | Exceptions | &nbsp;&nbsp;1. If no items are publicly shared or the owner does not have any items in their inventory<br>&nbsp;&nbsp;1.1 System displays an error message and returns to the owner's profile |
@@ -253,12 +253,12 @@
 |19| |
 |---|---|
 | Use Case Name | <b>OfferTradeWithFriends</b> |
-| Participating Actors | Borrower, owner |
-| Goal | Borrower offers a trade with an owner, and the trade consists of an item from owner’s inventory and 0 or more items from the borrower’s inventory |
-| Trigger | Borrower chooses trade option on an item in owner’s inventory. |
-| Precondition |  The item traded exists in owner’s inventory. |
-| Postcondition | A trade request is sent to the owner. |
-| Basic Flow | <ol><li>System prompts the borrower to choose 0 or more items from the borrower’s inventory</li><li> Borrower selects the item in his inventory that he wants to trade.</li><li>System sends a trade request to owner</li></ol> |
+| Participating Actors | Borrower, Owner |
+| Goal | Borrower offers a trade with an owner, and the trade consists of an item from the owner’s inventory and 0 or more items from the borrower’s inventory |
+| Trigger | Borrower chooses the Trade option on an item in the owner’s inventory |
+| Precondition |  The item to be traded exists in Owner’s inventory |
+| Postcondition | A trade request is sent to the owner |
+| Basic Flow | <ol><li>System prompts the borrower to choose 0 or more items from the borrower’s inventory.</li><li> Borrower selects the item(s) in their inventory that they want to trade.</li><li>System sends a trade request to Owner.</li></ol> |
 | Exceptions |  |
 | Includes | |
 | Related Artifacts | 03.01.01 |
@@ -267,11 +267,11 @@
 |---|---|
 | Use Case Name | <b>GetTradeNotifications</b> |
 | Participating Actors | Owner|
-| Goal | Owner get the trade request notification |
-| Trigger | Borrower sends a trade request to owner |
-| Precondition |  The trade request exists. |
-| Postcondition | Trade request displays to the owner. |
-| Basic Flow | <ol><li>System presents trade to owner</li></ol> |
+| Goal | Owner receives the trade request notification |
+| Trigger | Borrower sends a trade request to Owner and Owner chooses to view their Offered Trades |
+| Precondition |  A trade request exists |
+| Postcondition | The trade request is displayed to the owner |
+| Basic Flow | <ol><li>System presents the new trade request information to Owner.</li></ol> |
 | Exceptions |  |
 | Includes | |
 | Related Artifacts | 03.02.01 |
@@ -280,11 +280,11 @@
 |---|---|
 | Use Case Name | <b>AcceptTrade</b> |
 | Participating Actors | Owner|
-| Goal | Owner accepts the trade. |
-| Trigger | Owner get the trade notification. |
-| Precondition |  The trade exists. |
-| Postcondition | The trade is accepted. |
-| Basic Flow | <ol><li>System prompts the owner to accept trade or not.</li><li>Owner accepts trade.</li><li>System creates a transaction.</li></ol> |
+| Goal | Owner accepts the trade |
+| Trigger | Owner receives the trade notification and chooses the trade from the list of Offered Trades. |
+| Precondition |  The trade exists |
+| Postcondition | The trade is accepted |
+| Basic Flow | <ol><li>System prompts the owner to accept, decline, or counter the trade.</li><li>Owner accepts the trade.</li><li>System creates a transaction.</li></ol> |
 | Exceptions |  |
 | Includes | |
 | Related Artifacts | 03.03.01 |
@@ -293,11 +293,11 @@
 |---|---|
 | Use Case Name | <b>DeclineTrade</b> |
 | Participating Actors | Owner|
-| Goal | Owner declines trade. |
-| Trigger | Owner get the trade notification. |
-| Precondition |  The trade exists. |
-| Postcondition | The trade is declined. |
-| Basic Flow | <ol><li>System prompts the owner to accept trade or not.</li><li>Owner declines trade</li><li>System removes the transaction from notification list.</li></ol> |
+| Goal | Owner declines trade |
+| Trigger | Owner receives the trade notification and chooses the trade from the list of Offered Trades |
+| Precondition |  The trade exists |
+| Postcondition | The trade is declined |
+| Basic Flow | <ol><li>System prompts the owner to accept, decline, or counter the trade.</li><li>Owner declines the trade.</li><li>System removes the transaction from the owner's notification list.</li></ol> |
 | Exceptions |  |
 | Includes | |
 | Related Artifacts | 03.03.01 |
@@ -305,12 +305,12 @@
 |23| |
 |---|---|
 | Use Case Name | <b>OfferCounterTrade</b> |
-| Participating Actors | Owner, borrower|
-| Goal | Owner offers a counter trade initialized with the items of the declined trade. |
-| Trigger | Owner declines the trade from borrower and chooses to offer a counter trade. |
-| Precondition |  The trade is declined. |
-| Postcondition | A counter trade request is sent to borrower. |
-| Basic Flow | <ol><li>System send a counter-trade to the borrower</li><li>Borrower gets counter-trade notification.</li></ol> |
+| Participating Actors | Owner, Borrower|
+| Goal | Owner offers a counter trade initialized with the items of the suggested trade |
+| Trigger | Owner chooses to offer a counter trade |
+| Precondition |  The trade exists |
+| Postcondition | The counter trade request is sent to Borrower |
+| Basic Flow | <ol><li>System prompts the owner to choose 0 or more items from the owner's inventory.</li><li> Owner selects the item(s) in their inventory that they want to trade.</li><li>System sends a counter trade to the borrower.</li><li>Borrower receives the counter trade notification.</li></ol> |
 | Exceptions | |
 | Includes | |
 | Related Artifacts | 03.04.01 |
@@ -319,12 +319,12 @@
 |---|---|
 | Use Case Name | <b>EditTrade</b> |
 | Participating Actors | Owner or borrower|
-| Goal | Owner or borrower edits trade info. |
-| Trigger | Owner or borrower chooses edit option of the trade |
-| Precondition |  The trade exists. |
-| Postcondition | The trade info updates. |
-| Basic Flow | <ol><li>System displays trade info.</li><li> Owner chooses which trade info will be edited.</li><li>System prompts owner to enter new info.</li><li>Owner enters and submits new info.</li><li>System makes a change for trade info.</li></ol> |
-| Exceptions | &nbsp;&nbsp;4. If owner does not enter new info<br>&nbsp;&nbsp;4.1. System does not make any changes to the info<br>&nbsp;&nbsp;4.2. System returns to step 1. |
+| Goal | Owner or Borrower edits the trade information |
+| Trigger | Owner or Borrower chooses to edit a trade from a list of trades |
+| Precondition |  The trade exists |
+| Postcondition | The trade information updates |
+| Basic Flow | <ol><li>System displays the trade information.</li><li> Owner or Borrower chooses which trade will be edited.</li><li>System prompts Owner or Borrower to enter the new information.</li><li>Owner enters and submits the new information.</li><li>System makes a change to the trade information.</li></ol> |
+| Exceptions | &nbsp;&nbsp;4. If Owner or Borrower does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the trade<br>&nbsp;&nbsp;4.2. System returns to step 1 |
 | Includes | |
 | Related Artifacts | 03.05.01 |
 
@@ -333,10 +333,10 @@
 | Use Case Name | <b>DeleteTrade</b> |
 | Participating Actors | Borrower |
 | Goal | Borrower deletes the trade |
-| Trigger | Borrower chooses remove option of trade |
-| Precondition |  The trade exists. |
-| Postcondition | On success, the list of trades updated |
-| Basic Flow | <ol><li>System prompts the borrower to confirm</li><li> Borrower chooses to confirm</li><li>System removes the trade.</li></ol> |
+| Trigger | Borrower chooses the remove option of a trade in a list of trades|
+| Precondition |  The trade exists |
+| Postcondition | On success, the list of trades are updated |
+| Basic Flow | <ol><li>System prompts the borrower to confirm the removal.</li><li>Borrower chooses to confirm.</li><li>System removes the trade.</li></ol> |
 | Exceptions |  |
 | Includes | |
 | Related Artifacts | 03.06.01 |
