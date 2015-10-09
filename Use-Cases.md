@@ -254,7 +254,7 @@
 |19| |
 |---|---|
 | Use Case Name | <b>OfferTradeWithFriends</b> |
-| Participating Actors | Borrower <primary>, Owner |
+| Participating Actors | Borrower (primary), Owner |
 | Goal | Borrower offers a trade with an owner, and the trade consists of an item from the owner’s inventory and 0 or more items from the borrower’s inventory |
 | Trigger | Borrower chooses the Trade option on an item in the owner’s inventory |
 | Precondition |  The item to be traded exists in Owner’s inventory |
