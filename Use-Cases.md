@@ -262,7 +262,7 @@
 | Basic Flow | <ol><li>System prompts the borrower to choose 0 or more items from the borrower’s inventory.</li><li> Borrower selects the item(s) in their inventory that they want to trade.</li><li>System sends a trade request to Owner.</li></ol> |
 | Exceptions |  |
 | Includes | |
-| Related Artifacts | 03.01.01 |
+| Related Artifacts | 04.01.01 |
 
 |20| |
 |---|---|
@@ -275,7 +275,7 @@
 | Basic Flow | <ol><li>System presents the new trade request information to Owner.</li></ol> |
 | Exceptions |  |
 | Includes | |
-| Related Artifacts | 03.02.01 |
+| Related Artifacts | 04.02.01 |
 
 |21| |
 |---|---|
@@ -288,7 +288,7 @@
 | Basic Flow | <ol><li>System prompts the owner to accept, decline, or counter the trade.</li><li>Owner accepts the trade.</li><li>System creates a transaction.</li></ol> |
 | Exceptions |  |
 | Includes | |
-| Related Artifacts | 03.03.01 |
+| Related Artifacts | 04.03.01 |
 
 |22| |
 |---|---|
@@ -301,7 +301,7 @@
 | Basic Flow | <ol><li>System prompts the owner to accept, decline, or counter the trade.</li><li>Owner declines the trade.</li><li>System removes the transaction from the owner's notification list.</li></ol> |
 | Exceptions |  |
 | Includes | |
-| Related Artifacts | 03.03.01 |
+| Related Artifacts | 04.03.01 |
 
 |23| |
 |---|---|
@@ -314,7 +314,7 @@
 | Basic Flow | <ol><li>System prompts the owner to choose 0 or more items from the owner's inventory.</li><li> Owner selects the item(s) in their inventory that they want to trade.</li><li>System sends a counter trade to the borrower.</li><li>Borrower receives the counter trade notification.</li></ol> |
 | Exceptions | |
 | Includes | |
-| Related Artifacts | 03.04.01 |
+| Related Artifacts | 04.04.01 |
 
 |24| |
 |---|---|
@@ -327,20 +327,20 @@
 | Basic Flow | <ol><li>System displays the trade information.</li><li> Owner or Borrower chooses which trade will be edited.</li><li>System prompts Owner or Borrower to enter the new information.</li><li>Owner enters and submits the new information.</li><li>System makes a change to the trade information.</li></ol> |
 | Exceptions | &nbsp;&nbsp;4. If Owner or Borrower does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the trade<br>&nbsp;&nbsp;4.2. System returns to step 1 |
 | Includes | |
-| Related Artifacts | 03.05.01 |
+| Related Artifacts | 04.05.01 |
 
 |25| |
 |---|---|
 | Use Case Name | <b>DeleteTrade</b> |
 | Participating Actors | Borrower |
 | Goal | Borrower deletes the trade |
-| Trigger | Borrower chooses the remove option of a trade in a list of trades|
+| Trigger | Borrower is making a trade and chooses to cancel it |
 | Precondition |  The trade exists |
 | Postcondition | On success, the list of trades are updated |
-| Basic Flow | <ol><li>System prompts the borrower to confirm the removal.</li><li>Borrower chooses to confirm.</li><li>System removes the trade.</li></ol> |
+| Basic Flow | <ol><li>System prompts the borrower to confirm the deletion.</li><li>Borrower chooses to confirm.</li><li>System deletes the trade.</li></ol> |
 | Exceptions |  |
 | Includes | |
-| Related Artifacts | 03.06.01 |
+| Related Artifacts | 04.06.01 |
 
 |26| |
 |---|---|
@@ -353,7 +353,7 @@
 | Basic Flow | <ol><li> System prompts owner to comment on how to continue the trade.</li><li> Owner submits comment.</li><li>System sends email to of trade details to Owner and Borrower.</li></ol> |
 | Exceptions |  |
 | Includes | AcceptTrade |
-| Related Artifacts | 03.07.01 |
+| Related Artifacts | 04.07.01 |
 
 |27| |
 |---|---|
@@ -366,7 +366,7 @@
 | Basic Flow | <ol><li>System shows the Owner or Borrower's past trades.</li></ol> |
 | Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no past trades<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main history |
 | Includes | |
-| Related Artifacts | 03.08.01, 03.09.01 |
+| Related Artifacts | 04.08.01, 04.09.01 |
 
 |28| |
 |---|---|
@@ -379,7 +379,7 @@
 | Basic Flow | <ol><li> System shows the Owner or Borrower's current trades.</li></ol> |
 | Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no current trades<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main history |
 | Includes | |
-| Related Artifacts | 03.08.01, 03.09.01 |
+| Related Artifacts | 04.08.01, 04.09.01 |
 
 |29| |
 |---|---|
@@ -392,7 +392,7 @@
 | Basic Flow | <ol><li>  System shows trades that the Owner or Borrower have offered.</li></ol> |
 | Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no trades that they have offered<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main trades |
 | Includes | |
-| Related Artifacts | 03.08.01, 03.09.01 |
+| Related Artifacts | 04.08.01, 04.09.01 |
 
 |30| |
 |---|---|
@@ -405,7 +405,7 @@
 | Basic Flow | <ol><li>  System shows the trades offered to the owner or borrower.</li></ol> |
 | Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no trades offered to them<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main trades |
 | Includes | BrowseCurrentTrade, BrowsePastTrade |
-| Related Artifacts | 03.08.01, 03.09.01 |
+| Related Artifacts | 04.08.01, 04.09.01 |
 
 [Top](#navigate-this-page)
 ***
@@ -499,8 +499,8 @@
 | Precondition | Borrower would like to make a trade request with a friend, borrower knows what item they would like from their friend, and the borrower is not connected |
 | Postcondition | On success, the trade request is made once the borrower is online |
 | Basic Flow | <ol><li>System prompts the borrower for information regarding the trade request (implements OfferTradeWithFriends).</li><li>Borrower enters the information.</li><li>System saves the information and sends the trade request when the borrower is online.</li></ol> |
-| Exceptions | |
-| Includes | OfferTradeWithFriends |
+| Exceptions | &nbsp;&nbsp;2. If the owner removes the item while the borrower is offline<br>&nbsp;&nbsp;2.1 System displays an error message to the borrower<br>&nbsp;&nbsp;2.2 System removes the trade from the borrow's pending trades |
+| Includes | OfferTradeWithFriends, DeleteTrade |
 | Related Artifacts | 09.02.01 |
 
 | 38| |
