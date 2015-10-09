@@ -12,7 +12,7 @@
 |1||
 |---|---|
 | Use Case Name | <b>CreateAccount</b> |
-| Participating Actors | Borrower, Owner |
+| Participating Actors | Borrower or owner (primary) |
 | Goal | Borrower or owner has an account |
 | Trigger | Borrower or owner chooses the Create New Account option |
 | Precondition | Borrower or Owner has the application |
@@ -158,7 +158,7 @@
 |12| |
 |---|---|
 | Use Case Name | <b>AddFriend</b> |
-| Participating Actors | Owner, User |
+| Participating Actors | Owner (primary), User |
 | Goal | Owner adds User to their friend list |
 | Trigger | Owner chooses the Add Friend option |
 | Precondition |  User exists |
@@ -170,7 +170,7 @@
 |13| |
 |---|---|
 | Use Case Name | <b>RemoveFriend</b> |
-| Participating Actors | Owner, User |
+| Participating Actors | Owner (primary), User |
 | Goal | Owner deletes User from their friend list |
 | Trigger | Owner chooses the Remove Friend option while viewing a friend's profile |
 | Precondition |  User is in the owner's friend list |
@@ -194,7 +194,7 @@
 |15| |
 |---|---|
 | Use Case Name | <b>ViewOtherProfile</b> |
-| Participating Actors | Owner or Borrower, User |
+| Participating Actors | Owner or Borrower (primary), User |
 | Goal | Owner or borrower views the profile of anyone they know of including friends |
 | Trigger | Owner or borrower chooses a name from a list of users |
 | Precondition | The owner or borrower can search for the user or has them on their friend list |
@@ -343,7 +343,7 @@
 |26| |
 |---|---|
 | Use Case Name | <b>EmailTradeInfo</b> |
-| Participating Actors | Owner, borrower |
+| Participating Actors | Owner (primary), borrower |
 | Goal | Owner and borrower get emails of trade information |
 | Trigger | Owner chooses to accept trade |
 | Precondition |  The trade exists and Owner chooses to accept the trade |
