@@ -312,7 +312,6 @@
 | Postcondition | The counter trade request is sent to Borrower |
 | Basic Flow | <ol><li>System prompts the owner to make a counter trade.</li><li>Owner chooses to offer a counter trade.</li><li>System displays items from initial trade and prompts the owner to choose 0 or more items from the owner's inventory.</li><li> Owner selects the item(s) in their inventory that they want to trade.</li><li>System sends a counter trade to the borrower.</li><li>Borrower receives the counter trade notification.</li></ol> |
 | Exceptions | |
-| Includes | OfferTradeWithFriends, DeclineTrade |
 | Related Artifacts | 04.04.01 |
 
 |24| |
