@@ -1,15 +1,58 @@
 ### Navigate this page:
-1. [UC-Inventory](#inventory)
-2. [UC-Friends](#friends)
-3. [UC-Browse/Search Inventories of Friends](#browsesearch-inventories-of-friends)
-4. [UC-Trade with Friends](#trade-with-friends)
-5. [UC-Photographs of Items](#photographs-of-items)
-6. [UC-Offline Behaviour](#offline-behaviour)
-7. [UC-Configuration](#configuration)
-8. [UC-Account](#account)
+1. [UC-Account](#account)
+2. [UC-Inventory](#inventory)
+3. [UC-Friends](#friends)
+4. [UC-Browse/Search Inventories of Friends](#browsesearch-inventories-of-friends)
+5. [UC-Trade with Friends](#trade-with-friends)
+6. [UC-Photographs of Items](#photographs-of-items)
+7. [UC-Offline Behaviour](#offline-behaviour)
+8. [UC-Configuration](#configuration)
 
+# Account
+|1||
+|---|---|
+| Use Case Name | <b>CreateAccount</b> |
+| Participating Actors | Borrower, Owner |
+| Goal | Borrower or owner has an account |
+| Trigger | Borrower or owner chooses the Create New Account option |
+| Precondition | Borrower or owner has the application |
+| Postcondition | Borrower or owner has an account and becomes a user of the application |
+| Basic Flow | <ol><li>System prompts borrower or owner to enter username, password, and email address.</li><li>Borrower or owner enters and submits the information.</li><li>System saves user information and logs user into the system</li></ol> |
+| Exceptions | &nbsp;&nbsp;2. If borrower or owner leaves one of the information blank<br>&nbsp;&nbsp;2.1. System prompts error message.<br>&nbsp;&nbsp;2.2. System returns to step 1. |
+| Constraints | Username is unique |
+| Related Artifacts | 11.01.01 |
+
+| 2| |
+|---|---|
+| Use Case Name | <b>Login</b> |
+| Participating Actors | User |
+| Goal | User accesses the system |
+| Trigger | User requests to login | 
+| Precondition | User has account and is not logged into the system | 
+| Postcondition | User is logged into the system |
+| Basic Flow |<ol><li>System requests user to enter his username and password</li><li>User enters and submits his username and password</li><li>System validates user and logs user into the system</li></ol> |
+| Exceptions | &nbsp;&nbsp;3. If username or password does not match<br>&nbsp;&nbsp;3.1. System displays an error message.<br>&nbsp;&nbsp;3.2. System returns to step 1. |
+| Extends | CreateAccount |
+| Related Artifacts | 11.02.01 |
+
+
+| 3| |
+|---|---|
+| Use Case Name | <b>Logout</b> |
+| Participating Actors | User |
+| Goal | User is logged out from the application |
+| Trigger | User is done using the application |
+| Precondition | User is logged in |
+| Postcondition | User is logged out |
+| Basic Flow |<ol><li>User chooses to Logout</li><li>System displays a logout prompt</li><li>User decided to logout from the application</li><li>System logs the user out and sends user to login page</li></ol>
+| Exceptions | |
+| Includes | Login |
+| Related Artifacts | 11.03.01 |
+
+[Top](#navigate-this-page)
+***
 # Inventory
-|01.01.01| |
+|4| |
 |---|---|
 | Use Case Name | <b>AddItemToInventory</b> |
 | Participating Actors | Owner |
@@ -22,7 +65,7 @@
 | Includes | SetItemVisibility, SetItemCategory |
 | Related Artifacts | 01.01.01 |
 
-|01.01.01 / 01.04.01| |
+|5| |
 |---|---|
 | Use Case Name | <b>EditInventoryItem</b> |
 | Participating Actors | Owner |
@@ -35,7 +78,7 @@
 | Includes | SetItemVisibility, SetItemCategory |
 | Related Artifacts | 01.01.01,  01.04.01 |
 
-|01.01.01 / 01.05.01| |
+|6| |
 |---|---|
 | Use Case Name | <b>RemoveInventoryItem</b> |
 | Participating Actors | Owner |
@@ -48,7 +91,7 @@
 | Includes | DeclineTrade |
 | Related Artifacts | 01.01.01, 01.05.01 |
 
-|01.02.01| |
+|7| |
 |---|---|
 | Use Case Name | <b>ViewInventory</b> |
 | Participating Actors | Owner |
@@ -61,7 +104,7 @@
 | Includes | ViewItem |
 | Related Artifacts | 01.02.01 |
 
-|01.03.01| |
+|8| |
 |---|---|
 | Use Case Name | <b>ViewItem</b> |
 | Participating Actors | Owner |
@@ -73,7 +116,7 @@
 | Exceptions | |
 | Related Artifacts | 01.03.01 |
 
-|01.03.01 / 03.02.01| |
+|9| |
 |---|---|
 | Use Case Name | <b>SetItemVisibility</b> |
 | Participating Actors | Owner |
@@ -85,7 +128,7 @@
 | Exceptions | |
 | Related Artifacts | 01.03.01, 03.02.01 |
 
-|01.06.01| |
+|10| |
 |---|---|
 | Use Case Name | <b>SetItemCategory</b> |
 | Participating Actors | Owner |
@@ -101,7 +144,7 @@
 ***
 
 # Friends
-|02.01.01| |
+|11| |
 |---|---|
 | Use Case Name | <b>SearchUsername</b> |
 | Participating Actors | Owner |
@@ -113,7 +156,7 @@
 | Exceptions | &nbsp;&nbsp;3. If there are no users that match the query<br>&nbsp;&nbsp;3.1. System displays an error message<br>&nbsp;&nbsp;3.2. System returns to step 1|
 | Related Artifacts | 02.01.01 |
 
-|02.02.01| |
+|12| |
 |---|---|
 | Use Case Name | <b>AddFriend</b> |
 | Participating Actors | Owner, User |
@@ -125,7 +168,7 @@
 | Exceptions | &nbsp;&nbsp;3. If the user chooses to decline the request<br>&nbsp;&nbsp;3.1. The system removes the request from the user’s friend request list |
 | Related Artifacts | 02.02.01 |
 
-|02.03.01| |
+|13| |
 |---|---|
 | Use Case Name | <b>RemoveFriend</b> |
 | Participating Actors | Owner, User |
@@ -137,7 +180,7 @@
 | Exceptions | |
 | Related Artifacts | 02.03.01 |
 
-|02.04.01| |
+|14| |
 |---|---|
 | Use Case Name | <b>ViewPersonalProfile</b> |
 | Participating Actors | Owner or Borrower |
@@ -149,7 +192,7 @@
 | Exceptions | |
 | Related Artifacts | 02.04.01 |
 
-|02.05.01| |
+|15| |
 |---|---|
 | Use Case Name | <b>ViewOtherProfile</b> |
 | Participating Actors | Owner or Borrower, User |
@@ -165,7 +208,7 @@
 ***
 
 # Browse/Search Inventories of Friends
-|03.01.01| |
+|16| |
 |---|---|
 | Use Case Name | <b>SearchFriendInventory</b> |
 | Participating Actors | Borrower |
@@ -177,7 +220,7 @@
 | Exceptions | &nbsp;&nbsp;1. If no items are publicly shared or the owner does not have any items in their inventory<br>&nbsp;&nbsp;1.1 System displays an error message and returns to the owner's profile |
 | Related Artifacts | 03.01.01 |
 
-|03.01.02| |
+|17| |
 |---|---|
 | Use Case Name | <b>BrowseInventoryByCategory</b> |
 | Participating Actors | Borrower |
@@ -190,7 +233,7 @@
 | Includes | SearchFriendInventory |
 | Related Artifacts | 03.01.02 |
 
-|03.01.03| |
+|18| |
 |---|---|
 | Use Case Name | <b>BrowseInventoryByTextQuery</b> |
 | Participating Actors | Borrower |
@@ -207,7 +250,7 @@
 ***
 
 # Trade with Friends
-|03.01.01| |
+|19| |
 |---|---|
 | Use Case Name | <b>OfferTradeWithFriends</b> |
 | Participating Actors | Borrower, owner |
@@ -220,7 +263,7 @@
 | Includes | |
 | Related Artifacts | 03.01.01 |
 
-|03.02.01| |
+|20| |
 |---|---|
 | Use Case Name | <b>GetTradeNotifications</b> |
 | Participating Actors | Owner|
@@ -233,7 +276,7 @@
 | Includes | |
 | Related Artifacts | 03.02.01 |
 
-|03.03.01| |
+|21| |
 |---|---|
 | Use Case Name | <b>AcceptTrade</b> |
 | Participating Actors | Owner|
@@ -246,7 +289,7 @@
 | Includes | |
 | Related Artifacts | 03.03.01 |
 
-|03.03.01| |
+|22| |
 |---|---|
 | Use Case Name | <b>DeclineTrade</b> |
 | Participating Actors | Owner|
@@ -259,7 +302,7 @@
 | Includes | |
 | Related Artifacts | 03.03.01 |
 
-|03.04.01| |
+|23| |
 |---|---|
 | Use Case Name | <b>OfferCounterTrade</b> |
 | Participating Actors | Owner, borrower|
@@ -272,7 +315,7 @@
 | Includes | |
 | Related Artifacts | 03.04.01 |
 
-|03.05.01| |
+|24| |
 |---|---|
 | Use Case Name | <b>EditTrade</b> |
 | Participating Actors | Owner or borrower|
@@ -285,7 +328,7 @@
 | Includes | |
 | Related Artifacts | 03.05.01 |
 
-|03.06.01| |
+|25| |
 |---|---|
 | Use Case Name | <b>DeleteTrade</b> |
 | Participating Actors | Borrower |
@@ -298,7 +341,7 @@
 | Includes | |
 | Related Artifacts | 03.06.01 |
 
-|03.07.01| |
+|26| |
 |---|---|
 | Use Case Name | <b>EmailTradeInfo</b> |
 | Participating Actors | Owner, borrower |
@@ -311,7 +354,7 @@
 | Includes | |
 | Related Artifacts | 03.07.01 |
 
-|03.08.01 / 03.09.01| |
+|27| |
 |---|---|
 | Use Case Name | <b>BrowsePastTrades</b> |
 | Participating Actors | Owner or borrower |
@@ -324,7 +367,7 @@
 | Includes | |
 | Related Artifacts | 03.08.01, 03.09.01 |
 
-|03.08.01 / 03.09.01| |
+|28| |
 |---|---|
 | Use Case Name | <b>BrowseCurrentTrades</b> |
 | Participating Actors | Owner or borrower|
@@ -337,7 +380,7 @@
 | Includes | |
 | Related Artifacts | 03.08.01, 03.09.01 |
 
-|03.08.01 / 03.09.01| |
+|29| |
 |---|---|
 | Use Case Name | <b>BrowseMySentTrades</b> |
 | Participating Actors | Owner or borrower|
@@ -350,7 +393,7 @@
 | Includes | |
 | Related Artifacts | 03.08.01, 03.09.01 |
 
-|03.08.01 / 03.09.01| |
+|30| |
 |---|---|
 | Use Case Name | <b>BrowseTradesOfferedToMe</b> |
 | Participating Actors | Owner or borrower|
@@ -367,7 +410,7 @@
 ***
 
 # Photographs of Items
-| 06.01.01 / 06.04.01 | |
+| 31 | |
 |---|---|
 | Use Case Name | <b>AttachItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -380,7 +423,7 @@
 | Constraints | Image file to be under 65536 bytes in size |
 | Related Artifacts | 06.01.01, 06.04.01 |
 
-| 06.02.01 | |
+| 32| |
 |---|---|
 | Use Case Name | <b>ViewItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -393,7 +436,7 @@
 | Includes | DeleteItemPhotograph |
 | Related Artifacts | 06.02.01 |
 
-| 06.03.01 | |
+| 33| |
 |---|---|
 | Use Case Name | <b>DeleteItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -405,7 +448,7 @@
 | Exceptions | |
 | Related Artifacts | 06.03.01 |
 
-| 06.05.01 / 10.01.01 | |
+| 34 | |
 |---|---|
 | Use Case Name | <b>EnablePhotographDownload</b> |
 | Participating Actors | User |
@@ -417,7 +460,7 @@
 | Exceptions | |
 | Related Artifacts | 06.05.01, 10.01.01 |
 
-| 06.05.01 / 10.01.01 | |
+| 35 | |
 |---|---|
 | Use Case Name | <b>DisablePhotographDownload</b> |
 | Participating Actors | User |
@@ -433,7 +476,7 @@
 ***
 
 # Offline Behaviour
-| 09.01.01 | |
+| 36| |
 |---|---|
 | Use Case Name | <b>MakeInventoryItemsOffline</b> |
 | Participating Actors | Owner |
@@ -446,7 +489,7 @@
 | Extends | AddItemToInventory |
 | Related Artifacts | 09.01.01 |
 
-| 09.02.01 | |
+| 37| |
 |---|---|
 | Use Case Name | <b>MakeTradeOffline</b> |
 | Participating Actors | Borrower |
@@ -459,7 +502,7 @@
 | Extends | OfferTradeWithFriends |
 | Related Artifacts | 09.02.01 |
 
-| 09.03.01 | |
+| 38| |
 |---|---|
 | Use Case Name | <b>BrowseFriendInventoryOffline</b> |
 | Participating Actors | Owner |
@@ -475,7 +518,7 @@
 ***
 
 # Configuration
-| 10.02.01 | |
+| 39| |
 |---|---|
 | Use Case Name | <b>EditProfile</b> | 
 | Participating Actors | User |
@@ -490,46 +533,3 @@
 [Top](#navigate-this-page)
 ***
 
-# Account
-|11.01.01||
-|---|---|
-| Use Case Name | <b>CreateAccount</b> |
-| Participating Actors | Borrower, Owner |
-| Goal | Borrower or owner has an account |
-| Trigger | Borrower or owner chooses the Create New Account option |
-| Precondition | Borrower or owner has the application |
-| Postcondition | Borrower or owner has an account and becomes a user of the application |
-| Basic Flow | <ol><li>System prompts borrower or owner to enter username, password, and email address.</li><li>Borrower or owner enters and submits the information.</li><li>System saves user information and logs user into the system</li></ol> |
-| Exceptions | &nbsp;&nbsp;2. If borrower or owner leaves one of the information blank<br>&nbsp;&nbsp;2.1. System prompts error message.<br>&nbsp;&nbsp;2.2. System returns to step 1. |
-| Constraints | Username is unique |
-| Related Artifacts | 11.01.01 |
-
-| 11.02.01 | |
-|---|---|
-| Use Case Name | <b>Login</b> |
-| Participating Actors | User |
-| Goal | User accesses the system |
-| Trigger | User requests to login | 
-| Precondition | User has account and is not logged into the system | 
-| Postcondition | User is logged into the system |
-| Basic Flow |<ol><li>System requests user to enter his username and password</li><li>User enters and submits his username and password</li><li>System validates user and logs user into the system</li></ol> |
-| Exceptions | &nbsp;&nbsp;3. If username or password does not match<br>&nbsp;&nbsp;3.1. System displays an error message.<br>&nbsp;&nbsp;3.2. System returns to step 1. |
-| Extends | CreateAccount |
-| Related Artifacts | 11.02.01 |
-
-
-| 11.03.01 | |
-|---|---|
-| Use Case Name | <b>Logout</b> |
-| Participating Actors | User |
-| Goal | User is logged out from the application |
-| Trigger | User is done using the application |
-| Precondition | User is logged in |
-| Postcondition | User is logged out |
-| Basic Flow |<ol><li>User chooses to Logout</li><li>System displays a logout prompt</li><li>User decided to logout from the application</li><li>System logs the user out and sends user to login page</li></ol>
-| Exceptions | |
-| Includes | Login |
-| Related Artifacts | 11.03.01 |
-
-[Top](#navigate-this-page)
-***
