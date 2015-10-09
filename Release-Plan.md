@@ -9,7 +9,7 @@
 
 **Finish OO Analysis and Design - Finish by Oct 24th 2015, Due Oct 26th 2015** - Plan the initial UML class diagram which will encompass all the important classes and relationships within our app. 
 
-
+[Top](#navigate-this-page)
 ## Release planning for Project 4 
 ----------------------------------
 **TA Feedback - Finish by Oct 28th 2015** - Take the feedback for Project Part 3 into consideration and make any tweaks and changes to it. 
@@ -38,6 +38,7 @@
 * View my own profile
 * View other's profiles
 
+[Top](#navigate-this-page)
 ## Release planning for Project 5 (Full Prototype)
 --------------------------------------------------
 ### Browse/Search Inventories of Friends:
@@ -90,3 +91,5 @@ As a Borrower, I should be able to:
 * Deal with extra requirements
 * Add multimedia such as sounds, music
 * Create a trailer?
+
+[Top](#navigate-this-page)
