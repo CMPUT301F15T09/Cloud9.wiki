@@ -207,6 +207,161 @@
 ***
 
 # Trade with Friends
+|03.01.01| |
+|---|---|
+| Use Case Name | <b>OfferTradeWithFriends</b> |
+| Participating Actors | Borrower, owner |
+| Goal | Borrower offers a trade with an owner, and the trade consists of an item from owner’s inventory and 0 or more items from the borrower’s inventory |
+| Trigger | Borrower chooses trade option on an item in owner’s inventory. |
+| Precondition |  The item traded exists in owner’s inventory. |
+| Postcondition | A trade request is sent to the owner. |
+| Basic Flow | <ol><li>System prompts the borrower to choose 0 or more items from the borrower’s inventory</li><li> Borrower selects the item in his inventory that he wants to trade.</li><li>System sends a trade request to owner</li></ol> |
+| Exceptions |  |
+| Includes | |
+| Related Artifacts | 03.01.01 |
+
+|03.02.01| |
+|---|---|
+| Use Case Name | <b>GetTradeNotifications</b> |
+| Participating Actors | Owner|
+| Goal | Owner get the trade request notification |
+| Trigger | Borrower sends a trade request to owner |
+| Precondition |  The trade request exists. |
+| Postcondition | Trade request displays to the owner. |
+| Basic Flow | <ol><li>System presents trade to owner</li></ol> |
+| Exceptions |  |
+| Includes | |
+| Related Artifacts | 03.02.01 |
+
+|03.03.01| |
+|---|---|
+| Use Case Name | <b>AcceptTrade</b> |
+| Participating Actors | Owner|
+| Goal | Owner accepts the trade. |
+| Trigger | Owner get the trade notification. |
+| Precondition |  The trade exists. |
+| Postcondition | The trade is accepted. |
+| Basic Flow | <ol><li>System prompts the owner to accept trade or not.</li><li>Owner accepts trade.</li><li>System creates a transaction.</li></ol> |
+| Exceptions |  |
+| Includes | |
+| Related Artifacts | 03.03.01 |
+
+|03.03.01| |
+|---|---|
+| Use Case Name | <b>DeclineTrade</b> |
+| Participating Actors | Owner|
+| Goal | Owner declines trade. |
+| Trigger | Owner get the trade notification. |
+| Precondition |  The trade exists. |
+| Postcondition | The trade is declined. |
+| Basic Flow | <ol><li>System prompts the owner to accept trade or not.</li><li>Owner declines trade</li><li>System removes the transaction from notification list.</li></ol> |
+| Exceptions |  |
+| Includes | |
+| Related Artifacts | 03.03.01 |
+
+|03.04.01| |
+|---|---|
+| Use Case Name | <b>OfferCounterTrade</b> |
+| Participating Actors | Owner, borrower|
+| Goal | Owner offers a counter trade initialized with the items of the declined trade. |
+| Trigger | Owner declines the trade from borrower and chooses to offer a counter trade. |
+| Precondition |  The trade is declined. |
+| Postcondition | A counter trade request is sent to borrower. |
+| Basic Flow | <ol><li>System send a counter-trade to the borrower</li><li>Borrower gets counter-trade notification.</li></ol> |
+| Exceptions | |
+| Includes | |
+| Related Artifacts | 03.04.01 |
+
+|03.05.01| |
+|---|---|
+| Use Case Name | <b>EditTrade</b> |
+| Participating Actors | Owner or borrower|
+| Goal | Owner or borrower edits trade info. |
+| Trigger | Owner or borrower chooses edit option of the trade |
+| Precondition |  The trade exists. |
+| Postcondition | The trade info updates. |
+| Basic Flow | <ol><li>System displays trade info.</li><li> Owner chooses which trade info will be edited.</li><li>System prompts owner to enter new info.</li><li>Owner enters and submits new info.</li><li>System makes a change for trade info.</li></ol> |
+| Exceptions | &nbsp;&nbsp;4. If owner does not enter new info<br>&nbsp;&nbsp;4.1. System does not make any changes to the info<br>&nbsp;&nbsp;4.2. System returns to step 1. |
+| Includes | |
+| Related Artifacts | 03.05.01 |
+
+|03.06.01| |
+|---|---|
+| Use Case Name | <b>DeleteTrade</b> |
+| Participating Actors | Borrower |
+| Goal | Borrower deletes the trade |
+| Trigger | Borrower chooses remove option of trade |
+| Precondition |  The trade exists. |
+| Postcondition | On success, the list of trades updated |
+| Basic Flow | <ol><li>System prompts the borrower to confirm</li><li> Borrower chooses to confirm</li><li>System removes the trade.</li></ol> |
+| Exceptions |  |
+| Includes | |
+| Related Artifacts | 03.06.01 |
+
+|03.07.01| |
+|---|---|
+| Use Case Name | <b>EmailTradeInfo</b> |
+| Participating Actors | Owner, borrower |
+| Goal | Owner and borrower got emails of trade info. |
+| Trigger | Owner chooses accept option of trade notification. |
+| Precondition |  Owner accepts the trade. |
+| Postcondition | On success, owner and borrower got emails of trade info. |
+| Basic Flow | <ol><li> System prompts owner to comment for how to continue on with the trade</li><li> Owner submits comment.</li><li>System sends email to owner and borrower.</li></ol> |
+| Exceptions |  |
+| Includes | |
+| Related Artifacts | 03.07.01 |
+
+|03.08.01 / 03.09.01| |
+|---|---|
+| Use Case Name | <b>BrowsePastTrades</b> |
+| Participating Actors | Owner or borrower |
+| Goal | Owner or borrower’s past trades display. |
+| Trigger | Owner or borrower choose past trades option |
+| Precondition | Owner or borrower has past trades |
+| Postcondition | On success, owner or borrower’s past trades displays. |
+| Basic Flow | <ol><li>System shows the past trades.</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no past trades<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main history |
+| Includes | |
+| Related Artifacts | 03.08.01, 03.09.01 |
+
+|03.08.01 / 03.09.01| |
+|---|---|
+| Use Case Name | <b>BrowseCurrentTrades</b> |
+| Participating Actors | Owner or borrower|
+| Goal | Owner or borrower’s current trades display. |
+| Trigger | Owner or borrower choose current trades option |
+| Precondition |  Owner or borrower currently makes trades |
+| Postcondition | On success, owner or borrower’s current trades displays. |
+| Basic Flow | <ol><li> System shows the current trades.</li></ol> |
+| Exceptions |  |
+| Includes | |
+| Related Artifacts | 03.08.01, 03.09.01 |
+
+|03.08.01 / 03.09.01| |
+|---|---|
+| Use Case Name | <b>BrowseMySentTrades</b> |
+| Participating Actors | Owner or borrower|
+| Goal | Owner or borrower’s trades he offered displays. |
+| Trigger | Owner or borrower choose his trades option |
+| Precondition |  Owner or borrower has trades they have offered |
+| Postcondition | On success, owner or borrower’s trades he offered displayed. |
+| Basic Flow | <ol><li>  System shows trades that the owner or borrower has made before</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the owner or borrower |
+| Includes | |
+| Related Artifacts | 03.08.01, 03.09.01 |
+
+|03.08.01 / 03.09.01| |
+|---|---|
+| Use Case Name | <b>BrowseTradesOfferedToMe</b> |
+| Participating Actors | Owner or borrower|
+| Goal | Owner or borrower’s trades offered to him displays |
+| Trigger | Owner or borrower wants to know trades offered to him |
+| Precondition |  Owner or borrower has pending trades |
+| Postcondition | On success, owner or borrower’s trades offered to him displayed. |
+| Basic Flow | <ol><li>  System shows the trades offered to him.</li></ol> |
+| Exceptions |  |
+| Includes | BrowseCurrentTrade, BrowsePastTrade |
+| Related Artifacts | 03.08.01, 03.09.01 |
 
 [Top](#navigate-this-page)
 ***
