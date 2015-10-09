@@ -1,3 +1,3 @@
-> Refer to [https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/](storyboard)
+> Refer to [/storyboard](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/)
 
-![storyboard](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/TradioGC_Complete_Storyboard.jpg?raw=true)
+![storyboard](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/TradioGC_Storyboard.jpg?raw=true)
