@@ -429,7 +429,7 @@
 | Use Case Name | <b>ViewItemPhotograph</b> |
 | Participating Actors | Owner |
 | Goal | Owner views the image attached to an item |
-| Trigger | Owner views an item |
+| Trigger | Owner chooses an item to view |
 | Precondition | Item has photographs attached |
 | Postcondition | On success, the photograph of the item is displayed |
 | Basic Flow | <ol><li>System displays the item's information and its photograph.</li></ol> |
@@ -465,7 +465,7 @@
 |---|---|
 | Use Case Name | <b>DisablePhotographDownload</b> |
 | Participating Actors | User |
-| Goal | User unable to see item photographs |
+| Goal | User becomes unable to see item photographs |
 | Trigger | User chooses the Setting option |
 | Precondition | Item has photos |
 | Postcondition | On success, item photographs will not be displayed |
