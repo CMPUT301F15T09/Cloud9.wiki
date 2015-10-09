@@ -345,11 +345,11 @@
 |---|---|
 | Use Case Name | <b>EmailTradeInfo</b> |
 | Participating Actors | Owner, borrower |
-| Goal | Owner and borrower got emails of trade info. |
-| Trigger | Owner chooses accept option of trade notification. |
-| Precondition |  Owner accepts the trade. |
-| Postcondition | On success, owner and borrower got emails of trade info. |
-| Basic Flow | <ol><li> System prompts owner to comment for how to continue on with the trade</li><li> Owner submits comment.</li><li>System sends email to owner and borrower.</li></ol> |
+| Goal | Owner and borrower get emails of trade information |
+| Trigger | Owner chooses to accept trade |
+| Precondition |  The trade exists and Owner chooses to accept the trade |
+| Postcondition | On success, Owner and Borrower get emails of trade information |
+| Basic Flow | <ol><li> System prompts owner to comment on how to continue the trade.</li><li> Owner submits comment.</li><li>System sends email to of trade details to Owner and Borrower.</li></ol> |
 | Exceptions |  |
 | Includes | |
 | Related Artifacts | 03.07.01 |
@@ -357,12 +357,12 @@
 |27| |
 |---|---|
 | Use Case Name | <b>BrowsePastTrades</b> |
-| Participating Actors | Owner or borrower |
-| Goal | Owner or borrower’s past trades display. |
-| Trigger | Owner or borrower choose past trades option |
-| Precondition | Owner or borrower has past trades |
-| Postcondition | On success, owner or borrower’s past trades displays. |
-| Basic Flow | <ol><li>System shows the past trades.</li></ol> |
+| Participating Actors | Owner or Borrower |
+| Goal | Owner or Borrower’s past trades are displayed |
+| Trigger | Owner or Borrower chooses to view their past trades |
+| Precondition | Owner or Borrower has past trades |
+| Postcondition | On success, Owner or Borrower’s past trades are displayed |
+| Basic Flow | <ol><li>System shows the Owner or Borrower's past trades.</li></ol> |
 | Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no past trades<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main history |
 | Includes | |
 | Related Artifacts | 03.08.01, 03.09.01 |
@@ -370,39 +370,39 @@
 |28| |
 |---|---|
 | Use Case Name | <b>BrowseCurrentTrades</b> |
-| Participating Actors | Owner or borrower|
-| Goal | Owner or borrower’s current trades display. |
-| Trigger | Owner or borrower choose current trades option |
-| Precondition |  Owner or borrower currently makes trades |
-| Postcondition | On success, owner or borrower’s current trades displays. |
-| Basic Flow | <ol><li> System shows the current trades.</li></ol> |
-| Exceptions |  |
+| Participating Actors | Owner or Borrower|
+| Goal | Owner or Borrower’s current trades are displayed |
+| Trigger | Owner or Borrower chooses to view their current trades |
+| Precondition |  Owner or Borrower currently has trades pending or offered |
+| Postcondition | On success, Owner or Borrower’s current trades are displayed |
+| Basic Flow | <ol><li> System shows the Owner or Borrower's current trades.</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no current trades<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main history |
 | Includes | |
 | Related Artifacts | 03.08.01, 03.09.01 |
 
 |29| |
 |---|---|
 | Use Case Name | <b>BrowseMySentTrades</b> |
-| Participating Actors | Owner or borrower|
-| Goal | Owner or borrower’s trades he offered displays. |
-| Trigger | Owner or borrower choose his trades option |
-| Precondition |  Owner or borrower has trades they have offered |
-| Postcondition | On success, owner or borrower’s trades he offered displayed. |
-| Basic Flow | <ol><li>  System shows trades that the owner or borrower has made before</li></ol> |
-| Exceptions | &nbsp;&nbsp;1. If the owner or borrower |
+| Participating Actors | Owner or Borrower|
+| Goal | Owner or Borrower’s trades that they offered are displayed |
+| Trigger | Owner or Borrower chooses to view their pending trades |
+| Precondition |  Owner or Borrower has trades they have offered |
+| Postcondition | On success, Owner or Borrower’s trades that they offered are displayed |
+| Basic Flow | <ol><li>  System shows trades that the Owner or Borrower have offered.</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no trades that they have offered<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main trades |
 | Includes | |
 | Related Artifacts | 03.08.01, 03.09.01 |
 
 |30| |
 |---|---|
 | Use Case Name | <b>BrowseTradesOfferedToMe</b> |
-| Participating Actors | Owner or borrower|
-| Goal | Owner or borrower’s trades offered to him displays |
-| Trigger | Owner or borrower wants to know trades offered to him |
-| Precondition |  Owner or borrower has pending trades |
-| Postcondition | On success, owner or borrower’s trades offered to him displayed. |
-| Basic Flow | <ol><li>  System shows the trades offered to him.</li></ol> |
-| Exceptions |  |
+| Participating Actors | Owner or Borrower|
+| Goal | Owner or Borrower’s trades that are offered to them are displayed |
+| Trigger | Owner or Borrower chooses to view the trades offered to them |
+| Precondition |  Owner or Borrower has trades that were offered to them |
+| Postcondition | On success, Owner or Borrower’s trades that are offered to them are displayed |
+| Basic Flow | <ol><li>  System shows the trades offered to the owner or borrower.</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no trades offered to them<br>&nbsp;&nbsp;1.1. System displays an error message and returns to main trades |
 | Includes | BrowseCurrentTrade, BrowsePastTrade |
 | Related Artifacts | 03.08.01, 03.09.01 |
 
@@ -414,24 +414,24 @@
 |---|---|
 | Use Case Name | <b>AttachItemPhotograph</b> |
 | Participating Actors | Owner |
-| Goal | Owner attaches photographs of items to the item |
-| Trigger | Owner has gallery and item photos on it |
-| Precondition | Owner wants to add or modify item |
-| Postcondition | On success, item photographs attached to the item |
-| Basic Flow |<ol><li>System prompts owner to attach photographs</li><li>Owner selects photography from gallery</li><li>System attached photography to the item</li></ol> |
+| Goal | Owner attaches a photograph to an item |
+| Trigger | Owner chooses to modify or add an item |
+| Precondition | Owner has a gallery and item photos on it |
+| Postcondition | On success, the item's photograph is attached to the item |
+| Basic Flow |<ol><li>System prompts owner to attach a photograph.</li><li>Owner selects photograph from their gallery.</li><li>System attaches the photograph to the item description.</li></ol> |
 | Exceptions | |
-| Constraints | Image file to be under 65536 bytes in size |
+| Constraints | Image file must be under 65536 bytes in size |
 | Related Artifacts | 06.01.01, 06.04.01 |
 
 | 32| |
 |---|---|
 | Use Case Name | <b>ViewItemPhotograph</b> |
 | Participating Actors | Owner |
-| Goal | Owner views the attached photographs of item |
-| Trigger | Owner views on item |
+| Goal | Owner views the image attached to an item |
+| Trigger | Owner views an item |
 | Precondition | Item has photographs attached |
-| Postcondition | On success, the photographs of the item displayed |
-| Basic Flow | <ol><li>Owner selects on item</li><li>System displays item information and its photographs</li></ol> |
+| Postcondition | On success, the photograph of the item is displayed |
+| Basic Flow | <ol><li>System displays the item's information and its photograph.</li></ol> |
 | Exceptions | |
 | Includes | DeleteItemPhotograph |
 | Related Artifacts | 06.02.01 |
@@ -440,11 +440,11 @@
 |---|---|
 | Use Case Name | <b>DeleteItemPhotograph</b> |
 | Participating Actors | Owner |
-| Goal | Owner deletes any attached photographs on an item |
-| Trigger | Item has unclear photographs attached |
+| Goal | Owner deletes any attached photograph on an item |
+| Trigger | Owner chooses to modify or add an item |
 | Precondition | Item has photographs attached |
-| Postcondition | On success, item photographs removed from the attachment |
-| Basic Flow | <ol><li>System displays item information and its photographs</li><li>Owner selects on the unclear photograph</li><li>System prompts owner whether he wants to delete the photo</li><li>Owner agrees to delete the photo</li><li>System removes the photo from item</li></ol> |
+| Postcondition | On success, item photographs are removed from the item details |
+| Basic Flow | <ol><li>System displays item information and its photograph.</li><li>Owner selects the photograph.</li><li>System prompts Owner whether or not they want to delete the photograph.</li><li>Owner agrees to delete the photograph.</li><li>System removes the photo from the item.</li></ol> |
 | Exceptions | |
 | Related Artifacts | 06.03.01 |
 
@@ -452,11 +452,11 @@
 |---|---|
 | Use Case Name | <b>EnablePhotographDownload</b> |
 | Participating Actors | User |
-| Goal | User can see item photographs |
+| Goal | User is able to see item photographs |
 | Trigger | User chooses the Setting option |
 | Precondition | Item has photos |
-| Postcondition | On success, item photographs displayed |
-| Basic Flow | <ol><li>User goes to his setting</li><li>System displays user’s setting</li><li>User enables the photograph download</li><li>System shows item photographs</li></ol> |
+| Postcondition | On success, item photographs will be displayed |
+| Basic Flow | <ol><li>System displays the user’s settings.</li><li>User enables photograph download.</li><li>System shows item photographs when the user browses an inventory.</li></ol> |
 | Exceptions | |
 | Related Artifacts | 06.05.01, 10.01.01 |
 
@@ -464,11 +464,11 @@
 |---|---|
 | Use Case Name | <b>DisablePhotographDownload</b> |
 | Participating Actors | User |
-| Goal | User cannot see item photographs |
+| Goal | User unable to see item photographs |
 | Trigger | User chooses the Setting option |
 | Precondition | Item has photos |
 | Postcondition | On success, item photographs will not be displayed |
-| Basic Flow | <ol><li>User goes to his setting</li><li>System displays user’s setting</li><li>User disables the photograph download</li><li>System does not show item photographs</li></ol> |
+| Basic Flow | <ol><li>System displays the user’s settings.</li><li>User disables photograph download.</li><li>System does not show item photographs when the user browses an inventory.</li></ol> |
 | Exceptions | |
 | Related Artifacts | 06.05.01,  10.01.01 |
 
@@ -480,11 +480,11 @@
 |---|---|
 | Use Case Name | <b>MakeInventoryItemsOffline</b> |
 | Participating Actors | Owner |
-| Goal | Owner creates inventory items while offline, and pushes application and expenses information online once he gets connectivity |
-| Trigger | Owner chooses to add a new item to inventory |
-| Precondition | Owner has a new item to create, but does not have a connectivity in his phone |
-| Postcondition | On success, item is added automatically while owner gets connectivity |
-| Basic Flow | <ol><li>System prompts the owner with item detail prompts (implements AddItemToInventory)</li><li>Owner enters the information and submits it to the system</li><li>System saves the information and adds it to the owner’s inventory once the owner is reconnected</li></ol> |
+| Goal | Owner creates inventory items while offline, and pushes application and expenses information online once they get connectivity |
+| Trigger | Owner chooses to add a new item to their inventory |
+| Precondition | Owner has a new item to create, but does not have connectivity on their phone |
+| Postcondition | On success, item is added automatically once Owner gets connectivity |
+| Basic Flow | <ol><li>System prompts the owner with item detail prompts (implements AddItemToInventory).</li><li>Owner enters the information and submits it to the system.</li><li>System saves the information and adds it to the owner’s inventory once the owner is reconnected.</li></ol> |
 | Exceptions | |
 | Extends | AddItemToInventory |
 | Related Artifacts | 09.01.01 |
@@ -493,11 +493,11 @@
 |---|---|
 | Use Case Name | <b>MakeTradeOffline</b> |
 | Participating Actors | Borrower |
-| Goal | Borrower requests a trade offline and the system will send the request online once the borrower gets connected |
+| Goal | Borrower requests a trade offline and the system sends the request online once the borrower gets connected |
 | Trigger | Borrower chooses to make a trade while they are not connected |
-| Precondition | Borrower would like to make a trade request with a friend, borrower knows what item they would like from their friend, the borrower is not connected |
+| Precondition | Borrower would like to make a trade request with a friend, borrower knows what item they would like from their friend, and the borrower is not connected |
 | Postcondition | On success, the trade request is made once the borrower is online |
-| Basic Flow | <ol><li>System prompts the borrower for information regarding the trade request (implements OfferTradeWithFriends)</li><li>Borrower enters the information</li><li>System saves the information and sends the trade request when the borrower is online</li></ol> |
+| Basic Flow | <ol><li>System prompts the borrower for information regarding the trade request (implements OfferTradeWithFriends).</li><li>Borrower enters the information.</li><li>System saves the information and sends the trade request when the borrower is online.</li></ol> |
 | Exceptions | |
 | Extends | OfferTradeWithFriends |
 | Related Artifacts | 09.02.01 |
@@ -510,7 +510,7 @@
 | Trigger | Owner chooses to view a friend inventory |
 | Precondition | Owner has viewed the inventory before and the system has the inventory cached in its memory |
 | Postcondition | On success, the owner sees their friend’s inventory list |
-| Basic Flow | <ol><li>System displays saved friend inventory</li></ol> |
+| Basic Flow | <ol><li>System displays the saved friend inventory.</li></ol> |
 | Exceptions | |
 | Related Artifacts | 09.03.01 |
 
@@ -524,10 +524,10 @@
 | Participating Actors | User |
 | Goal | User changes their profile information |
 | Trigger | User chooses the Edit Profile option |
-| Precondition | User has an account, and user knows the information they want to change |
+| Precondition | User has an account, and User knows the information they want to change |
 | Postcondition | On success, the user’s profile information is changed |
-| Basic Flow |<ol><li>System displays user’s profile</li><li>User chooses to edit his profile</li><li>System prompts user to enter new information</li><li>User enters and submits new information</li><li>System makes a change for user profile</li></ol> |
-| Exceptions | &nbsp;&nbsp;4. If user does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the information<br>&nbsp;&nbsp;4.2. System returns to step 1. |
+| Basic Flow |<ol><li>System prompts User to enter new information.</li><li>User enters and submits new information.</li><li>System makes the changes on the user's profile.</li></ol> |
+| Exceptions | &nbsp;&nbsp;4. If the user does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the information<br>&nbsp;&nbsp;4.2. System returns to step 1. |
 | Related Artifacts | 10.02.01 |
 
 [Top](#navigate-this-page)
