@@ -487,7 +487,7 @@
 | Postcondition | On success, item is added automatically once Owner gets connectivity |
 | Basic Flow | <ol><li>System prompts the owner with item detail prompts (implements AddItemToInventory).</li><li>Owner enters the information and submits it to the system.</li><li>System saves the information and adds it to the owner’s inventory once the owner is reconnected.</li></ol> |
 | Exceptions | |
-| Extends | AddItemToInventory |
+| Includes | AddItemToInventory |
 | Related Artifacts | 09.01.01 |
 
 | 37| |
@@ -500,7 +500,7 @@
 | Postcondition | On success, the trade request is made once the borrower is online |
 | Basic Flow | <ol><li>System prompts the borrower for information regarding the trade request (implements OfferTradeWithFriends).</li><li>Borrower enters the information.</li><li>System saves the information and sends the trade request when the borrower is online.</li></ol> |
 | Exceptions | |
-| Extends | OfferTradeWithFriends |
+| Includes | OfferTradeWithFriends |
 | Related Artifacts | 09.02.01 |
 
 | 38| |
