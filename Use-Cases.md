@@ -261,7 +261,6 @@
 | Postcondition | A trade request is sent to the owner |
 | Basic Flow | <ol><li>System prompts the borrower to choose 0 or more items from the borrower’s inventory.</li><li> Borrower selects the item(s) in their inventory that they want to trade.</li><li>System sends a trade request to Owner.</li></ol> |
 | Exceptions |  |
-| Includes | GetTradeNotification |
 | Related Artifacts | 04.01.01 |
 
 |20| |
