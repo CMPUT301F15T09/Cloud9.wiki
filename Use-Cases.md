@@ -529,6 +529,7 @@
 | Postcondition | On success, the user’s profile information is changed |
 | Basic Flow |<ol><li>System prompts User to enter new information.</li><li>User enters and submits new information.</li><li>System makes the changes on the user's profile.</li></ol> |
 | Exceptions | &nbsp;&nbsp;4. If the user does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the information<br>&nbsp;&nbsp;4.2. System returns to step 1. |
+| Extends | ViewPersonalProfile |
 | Related Artifacts | 10.02.01 |
 
 [Top](#navigate-this-page)
