@@ -287,7 +287,7 @@
 | Postcondition | The trade is accepted |
 | Basic Flow | <ol><li>System prompts the owner to accept, decline, or counter the trade.</li><li>Owner accepts the trade.</li><li>System creates a transaction.</li></ol> |
 | Exceptions |  |
-| Includes | |
+| Includes | EmailTradeInfo |
 | Related Artifacts | 04.03.01 |
 
 |22| |
@@ -352,7 +352,7 @@
 | Postcondition | On success, Owner and Borrower get emails of trade information |
 | Basic Flow | <ol><li> System prompts owner to comment on how to continue the trade.</li><li> Owner submits comment.</li><li>System sends email to of trade details to Owner and Borrower.</li></ol> |
 | Exceptions |  |
-| Includes | AcceptTrade |
+| Includes |  |
 | Related Artifacts | 04.07.01 |
 
 |27| |
