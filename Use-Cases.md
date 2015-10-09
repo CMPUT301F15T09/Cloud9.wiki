@@ -100,7 +100,7 @@
 | Postcondition | On success, Owner’s list of inventory items are displayed |
 | Basic Flow | &nbsp;&nbsp;1. System displays the list of items in Owner's inventory. |
 | Exceptions | &nbsp;&nbsp;1. If there are no items in the owner's inventory<br>&nbsp;&nbsp;1.1 System returns an error message<br>&nbsp;&nbsp;1.2 System returns to the owner's Profile page|
-| Includes | ViewItem |
+| Extends | ViewItem |
 | Related Artifacts | 01.02.01 |
 
 |8| |
