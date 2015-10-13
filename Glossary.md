@@ -13,6 +13,9 @@ Gift cards that can be placed inside a user's inventory.
 #### Item Visibility
 Defines if the item is visible to other users (public), or hidden (private).
 
+#### Item Category
+Defines the kind of item which should be one of department stores, electronics, entertainment, fashion, food and dining, family, health and beauty, home and office, sports, and other.
+
 #### Download Photograph
 Being able to see a visual photograph of an item in another user's inventory.
 
