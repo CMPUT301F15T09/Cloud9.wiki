@@ -1,6 +1,9 @@
 #### User
 An individual who utilizes the TradeoGC app.
 
+#### Friend
+A relationship between users which can have a transaction with each other.
+
 #### Owner
 A user that has items for trade inside their inventory.
 
@@ -30,3 +33,12 @@ A borrower requesting an trade with another user.
 
 #### Counter Trade
 An owner receiving a trade being able to select different items to trade.
+
+#### User Name
+Unique identification used for logging in and searching.
+
+#### Notification
+Shows the request of adding a friend or receiving a trade. 
+
+#### Profile
+Records user's location and contact info.
