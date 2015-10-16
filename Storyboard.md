@@ -6,6 +6,7 @@
 5. [Photographs](#photographs)
 6. [Configuration](#configuration)
 7. [Profile](#profile)
+8. [Slideshow prototype](#slideshow)
 
 
 ## Inventory
@@ -36,4 +37,8 @@
 ## Profile
 ![profile]
 (https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/Picture_StoryBoards/profile.png)
+[Top](#navigate-this-page)
+
+## Slideshow Prototype
+https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/TradioGC%20Powerpoint.odg
 [Top](#navigate-this-page)
