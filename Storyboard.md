@@ -5,6 +5,7 @@
 4. [Trade](#trade)
 5. [Photographs](#photographs)
 6. [Configuration](#configuration)
+7. [Profile](#profile)
 
 ## Inventory
 ![adding item](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/Picture_StoryBoards/AddingItem.png?raw=true)
@@ -29,4 +30,9 @@
 
 ## Configuration
 ![profile configuration](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/Picture_StoryBoards/SettingsMenu.png?raw=true)
+[Top](#navigate-this-page)
+
+## Profile
+![profile]
+(https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/Picture_StoryBoards/profile.png)
 [Top](#navigate-this-page)
