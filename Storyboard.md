@@ -24,7 +24,7 @@ In Market Search, the user can search based on the category, the price range and
 [Top](#navigate-this-page)
 ## Trade
 ![trade](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/Picture_StoryBoards/Trades.png?raw=true)
-In Trades, the suer can view pending trades, accepted trades, rejected trades and trades offered to them. By clicking on these options the user can accept the trades offered to them or view the information about previous and pending trades.
+In Trades, the user can view pending trades, accepted trades, rejected trades and trades offered to them. By clicking on these options the user can accept the trades offered to them or view the information about previous and pending trades.
 [Top](#navigate-this-page)
 
 ## Photographs
