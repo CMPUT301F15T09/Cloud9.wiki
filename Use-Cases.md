@@ -18,7 +18,7 @@
 | Precondition | Borrower or Owner has the application |
 | Postcondition | Borrower or Owner has an account and becomes a user of the application |
 | Basic Flow | <ol><li>System prompts Borrower or Owner to enter a username, password.</li><li>Borrower or Owner enters and submits the information.</li><li>System saves user information and logs the user into the system.</li></ol> |
-| Exceptions | &nbsp;&nbsp;2. If Borrower or Owner leaves one of the information blank or the username has existed<br>&nbsp;&nbsp;2.1. System prompts error message<br>&nbsp;&nbsp;2.2. System returns to step . |
+| Exceptions | &nbsp;&nbsp;2. If Borrower or Owner leaves one of the information blank or the username has existed<br>&nbsp;&nbsp;2.1. System prompts error message<br>&nbsp;&nbsp;2.2. System returns to step 1. |
 | Constraints | Username is unique |
 | Related Artifacts | 11.01.01 |
 
