@@ -14,8 +14,8 @@
 In inventory, you can add items and attach various attributes to each item.
 [Top](#navigate-this-page)
 ## Friends
-![adding friends](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/Picture_StoryBoards/Friends.png?raw=true)
-In Friends, you can search for friends to add, accept friend requests and delete friends as well.
+![friends storyboard](https://github.com/CMPUT301F15T09/Cloud9/blob/yunita/docs/storyboard/Picture_StoryBoards/FriendsStoryboard.jpg?raw=true)
+In Friends, you can search for friends to add, view their profiles and delete friends as well.
 [Top](#navigate-this-page)
 ## Market Search
 ![market menu](https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/Picture_StoryBoards/MarketMenu.png?raw=true)
