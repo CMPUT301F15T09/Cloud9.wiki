@@ -37,10 +37,6 @@ By using the dropdown menu, the user can change their settings or logout of thei
 [Top](#navigate-this-page)
 ## Profile
 ![profile]
-(https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/Picture_StoryBoards/profile.png)
-The user can view their own profile and edit information about themselves in their bio.
-[Top](#navigate-this-page)
-## Slideshow Prototype
-https://github.com/CMPUT301F15T09/Cloud9/blob/master/docs/storyboard/TradioGC%20Powerpoint.odg
-This slideshow follows the user's suede of our app and has been commented on for further clarity.
+(https://github.com/CMPUT301F15T09/Cloud9/blob/yunita/docs/storyboard/Picture_StoryBoards/EditProfileStoryboard.jpg?raw=true)
+The user can view their own profile and edit information about themselves.
 [Top](#navigate-this-page)
