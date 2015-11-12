@@ -14,11 +14,11 @@
 | Use Case Name | <b>CreateAccount</b> |
 | Participating Actors | Borrower or owner (primary) |
 | Goal | Borrower or owner has an account |
-| Trigger | Borrower or owner chooses the Create New Account option |
-| Precondition | Borrower or Owner has the application |
+| Trigger | Borrower or owner chooses the option to create an account |
+| Precondition | Borrower or Owner has the application and knows their information for creating a new account |
 | Postcondition | Borrower or Owner has an account and becomes a user of the application |
-| Basic Flow | <ol><li>System prompts Borrower or Owner to enter a username, password.</li><li>Borrower or Owner enters and submits the information.</li><li>System saves user information and logs the user into the system.</li></ol> |
-| Exceptions | &nbsp;&nbsp;2. If Borrower or Owner leaves one of the information blank or the username has existed<br>&nbsp;&nbsp;2.1. System prompts error message<br>&nbsp;&nbsp;2.2. System returns to step 1. |
+| Basic Flow | <ol><li>System prompts Borrower or Owner to enter their username, city, phone number, and email address.</li><li>Borrower or Owner enters and submits the information.</li><li>System creates an account with the information, and logs the user into the system.</li></ol> |
+| Exceptions | &nbsp;&nbsp;2. If Borrower or Owner leaves one of the information blank or the username already exists<br>&nbsp;&nbsp;2.1. System displays an error message<br>&nbsp;&nbsp;2.2. System returns to step 1. |
 | Constraints | Username is unique |
 | Related Artifacts | 11.01.01 |
 
@@ -30,8 +30,8 @@
 | Trigger | User requests to login | 
 | Precondition | User has an account and is not logged into the system | 
 | Postcondition | User is logged into the system |
-| Basic Flow |<ol><li>System requests User to enter their username and password.</li><li>User enters and submits their username and password.</li><li>System validates the user information and logs user into the system.</li></ol> |
-| Exceptions | &nbsp;&nbsp;3. If username or password does not match<br>&nbsp;&nbsp;3.1. System displays an error message.<br>&nbsp;&nbsp;3.2. System returns to step 1. |
+| Basic Flow |<ol><li>System requests User to enter their username.</li><li>User enters and submits their username.</li><li>System validates the user information and logs user into the system.</li></ol> |
+| Exceptions | &nbsp;&nbsp;3. If username does not exist<br>&nbsp;&nbsp;3.1. System displays an error message<br>&nbsp;&nbsp;3.2. System returns to step 1 |
 | Extends | CreateAccount, Logout |
 | Related Artifacts | 11.02.01 |
 
@@ -55,12 +55,12 @@
 |---|---|
 | Use Case Name | <b>AddItemToInventory</b> |
 | Participating Actors | Owner |
-| Goal | Owner adds a new item to his inventory |
-| Trigger | Owner chooses to add a new item to the inventory |
-| Precondition | Owner enters the name, quantity, quality, category, visibility, and comments |
-| Postcondition | On success, new item is added to inventory |
-| Basic Flow | <ol><li>System prompts Owner to enter the name, quantity, quality, category, visibility, and comments.</li><li>Owner enters and submits item information.</li><li>System adds new item to Owner's inventory.</li></ol> |
-| Exceptions |&nbsp;&nbsp;2.  If Owner does not enter the item name<br>&nbsp;&nbsp;2.1. System shows an error message<br>&nbsp;&nbsp;2.2. System prompts Owner to enter a name|
+| Goal | Owner adds a new item to their inventory |
+| Trigger | Owner chooses to add a new item to their inventory while viewing their inventory |
+| Precondition | Owner wants to add a new item and knows the information to be entered for it |
+| Postcondition | On success, the new item is added to the inventory |
+| Basic Flow | <ol><li>System prompts Owner to upload a picture of the item and to enter its name, category, quality, quantity, visibility, price, and description.</li><li>Owner enters and submits item information.</li><li>System adds the new item to Owner's inventory.</li></ol> |
+| Exceptions |&nbsp;&nbsp;3.  If Owner does not enter the item name<br>&nbsp;&nbsp;3.1. System shows an error message<br>&nbsp;&nbsp;3.2. System prompts Owner to enter a name|
 | Includes | SetItemVisibility, SetItemCategory |
 | Related Artifacts | 01.01.01 |
 
@@ -69,11 +69,11 @@
 | Use Case Name | <b>EditInventoryItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner changes the inventory item information |
-| Trigger | Owner chooses an item from the inventory to be edited |
+| Trigger | Owner is viewing one of their own item's details and chooses to modify it |
 | Precondition | Owner knows the information to be modified |
 | Postcondition | On success, the new item information is updated |
-| Basic Flow | <ol><li>System displays item information.</li><li>Owner chooses which item information will be edited.</li><li>System prompts Owner to enter new information.</li><li>Owner enters and submits new information.</li><li>System changes the item information.</li></ol> |
-| Exceptions | &nbsp;&nbsp;4. If Owner does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the information<br>&nbsp;&nbsp;4.2. System returns to step 1|
+| Basic Flow | <ol><li>System displays the current item information.</li><li>Owner modifies the item information and submits the new information.</li><li>System changes the item information.</li></ol> |
+| Exceptions | &nbsp;&nbsp;3. If Owner does not enter new information<br>&nbsp;&nbsp;3.1. System does not make any changes to the information<br>&nbsp;&nbsp;3.2. System returns to display the item's details |
 | Includes | SetItemVisibility, SetItemCategory |
 | Related Artifacts | 01.01.01,  01.04.01 |
 
@@ -84,9 +84,9 @@
 | Goal | Owner deletes the inventory item |
 | Trigger | Owner chooses an item to be removed from the inventory |
 | Precondition | Owner knows the item to be deleted and it exists in the inventory |
-| Postcondition | On success, the list of inventory items are updated |
-| Basic Flow | <ol><li>System displays the item's information.</li><li>Owner chooses to remove the item from inventory.</li><li>System prompts the owner to confirm.</li><li>Owner chooses to confirm.</li><li>System removes the item from the owner’s inventory.</li></ol> |
-| Exceptions | &nbsp;&nbsp;5. If the item is currently in a pending trade<br>&nbsp;&nbsp;5.1 The system declines the pending trade<br>&nbsp;&nbsp;5.2 The system removes the item from inventory|
+| Postcondition | On success, the item is removed from the owner's inventory |
+| Basic Flow | <ol><li>System removes the item from the owner’s inventory.</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the item is currently in a pending trade<br>&nbsp;&nbsp;1.1 The system declines the pending trade<br>&nbsp;&nbsp;1.2 The system removes the item from inventory |
 | Includes | DeclineTrade |
 | Related Artifacts | 01.01.01, 01.05.01 |
 
@@ -98,8 +98,8 @@
 | Trigger | Owner chooses the Inventory option from their profile |
 | Precondition | There are items in the owner's inventory |
 | Postcondition | On success, Owner’s list of inventory items are displayed |
-| Basic Flow | &nbsp;&nbsp;1. System displays the list of items in Owner's inventory. |
-| Exceptions | &nbsp;&nbsp;1. If there are no items in the owner's inventory<br>&nbsp;&nbsp;1.1 System returns an error message<br>&nbsp;&nbsp;1.2 System returns to the owner's Profile page|
+| Basic Flow | &nbsp;&nbsp;1. System displays the list of items in the owner's inventory. |
+| Exceptions | &nbsp;&nbsp;1. If there are no items in the owner's inventory<br>&nbsp;&nbsp;1.1 System returns an error message<br>&nbsp;&nbsp;1.2 System returns to the owner's Profile page |
 | Extends | ViewItem |
 | Related Artifacts | 01.02.01 |
 
@@ -108,8 +108,8 @@
 | Use Case Name | <b>ViewItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner views an inventory item and its details |
-| Trigger | Owner chooses a specific item from their inventory |
-| Precondition |  The item exists in inventory and Owner knows the item to be viewed|
+| Trigger | Owner chooses a specific item from their inventory to view |
+| Precondition |  The item exists in the inventory and the owner knows the item to be viewed|
 | Postcondition | On success, the item's information is displayed |
 | Basic Flow | &nbsp;&nbsp;1. System displays the item information. |
 | Exceptions | |
@@ -120,10 +120,10 @@
 | Use Case Name | <b>SetItemVisibility</b> |
 | Participating Actors | Owner |
 | Goal | Owner sets whether or not the item will be publicly displayed |
-| Trigger | Owner chooses to modify or add an item |
-| Precondition |  Item exists in the inventory and Owner knows what the visibility should be set as|
-| Postcondition | On success, the item will be set to public or private |
-| Basic Flow | <ol><li>System prompts the owner to set the item visibility.</li><li>Owner selects one and saves it.</li><li>System updates the item’s visibility.</li></ol> |
+| Trigger | Owner chooses to edit or add an item |
+| Precondition |  Item exists in the inventory and Owner knows what the visibility should be set as |
+| Postcondition | On success, the item's visibility will be set to public or private |
+| Basic Flow | <ol><li>System displays the item information to be edited, including the options for visibility.</li><li>Owner selects one and saves it.</li><li>System updates the item’s visibility.</li></ol> |
 | Exceptions | |
 | Related Artifacts | 01.03.01, 03.02.01 |
 
@@ -132,10 +132,10 @@
 | Use Case Name | <b>SetItemCategory</b> |
 | Participating Actors | Owner |
 | Goal | Owner selects a category for an item |
-| Trigger | Owner chooses to modify or add an item |
-| Precondition |  Item exists in the inventory and the owner knows what category the item should be set as|
-| Postcondition | On success, the item will be in a category |
-| Basic Flow | <ol><li>System prompts the owner to set the item's category by choosing from ten options</li><li>Owner selects one and saves it.</li><li>System updates the item’s category.</li></ol> |
+| Trigger | Owner chooses to edit or add an item |
+| Precondition |  Item exists in the inventory and the owner knows what category the item should be set as |
+| Postcondition | On success, the item will be placed in the chosen category |
+| Basic Flow | <ol><li>System displays the item information to be edited, including the options for categories.</li><li>Owner selects one and saves it.</li><li>System updates the item’s category.</li></ol> |
 | Exceptions | |
 | Related Artifacts | 01.06.01 |
 
@@ -148,11 +148,11 @@
 | Use Case Name | <b>SearchUsername</b> |
 | Participating Actors | Owner |
 | Goal | Owner finds another user |
-| Trigger | Owner chooses the Find Friend option |
+| Trigger | Owner chooses the option to add a friend |
 | Precondition |  Owner knows at least part of the username to be searched |
 | Postcondition | On success, a list of usernames matching the query is shown |
-| Basic Flow | <ol><li>System asks Owner for the username they want to search for.</li><li>Owner submits username.</li><li>System displays a list of matching users.</li></ol> |
-| Exceptions | &nbsp;&nbsp;3. If there are no users that match the query<br>&nbsp;&nbsp;3.1. System displays an error message<br>&nbsp;&nbsp;3.2. System returns to step 1|
+| Basic Flow | <ol><li>System prompts the owner to enter at least part of the username they want to search for.</li><li>Owner submits the text query.</li><li>System displays a list of matching users.</li></ol> |
+| Exceptions | &nbsp;&nbsp;3. If there are no users that match the query<br>&nbsp;&nbsp;3.1. System displays no users |
 | Related Artifacts | 02.01.01 |
 
 |12| |
@@ -160,22 +160,22 @@
 | Use Case Name | <b>AddFriend</b> |
 | Participating Actors | Owner (primary), User |
 | Goal | Owner adds User to their friend list |
-| Trigger | Owner chooses the Add Friend option |
-| Precondition |  User exists |
+| Trigger | Owner chooses the Add Friend option while viewing the user's profile |
+| Precondition |  User exists and is not already on the Owner's friend list |
 | Postcondition | On success, User is added to Owner’s friend list |
-| Basic Flow | <ol><li>System sends a friend request to the user.</li><li>System prompts User to respond to the friend request.</li><li>User chooses to accept.</li><li>System adds both users onto their respective friend lists.</li></ol> |
-| Exceptions | &nbsp;&nbsp;3. If the user chooses to decline the request<br>&nbsp;&nbsp;3.1. The system removes the request from the user’s friend request list |
+| Basic Flow | <ol><li>System adds User to Owner's friend list.</li></ol> |
+| Exceptions | |
 | Related Artifacts | 02.02.01 |
 
 |13| |
 |---|---|
 | Use Case Name | <b>RemoveFriend</b> |
 | Participating Actors | Owner (primary), User |
-| Goal | Owner deletes User from their friend list |
-| Trigger | Owner chooses the Remove Friend option while viewing a friend's profile |
+| Goal | Owner removes User from their friend list |
+| Trigger | Owner chooses the user to be removed from their friend list |
 | Precondition |  User is in the owner's friend list |
 | Postcondition | On success, User is removed from Owner’s friend list |
-| Basic Flow | <ol><li>System prompts Owner to confirm the deletion.</li><li>Owner chooses to confirm removal.</li><li>System deletes User from Owner’s friend list and deletes Owner from User’s friend list.</li></ol> |
+| Basic Flow | <ol><li>System removes User from Owner's friend list.</li></ol> |
 | Exceptions | |
 | Related Artifacts | 02.03.01 |
 
@@ -197,9 +197,9 @@
 | Participating Actors | Owner or Borrower (primary), User |
 | Goal | Owner or borrower views the profile of anyone they know of including friends |
 | Trigger | Owner or borrower chooses a name from a list of users |
-| Precondition | The owner or borrower can search for the user or has them on their friend list |
+| Precondition | Owner or borrower can search for the user or has them on their friend list |
 | Postcondition | On success, User's profile is displayed |
-| Basic Flow | <ol><li>System prompts owner or borrower with a list of options (including “View Profile”).</li><li>Owner or borrower chooses to view the user’s profile.</li><li>System displays the user’s profile.</li></ol> |
+| Basic Flow | <ol><li>System displays the user’s profile.</li></ol> |
 | Exceptions | |
 | Related Artifacts | 02.05.01 |
 
@@ -213,11 +213,11 @@
 | Participating Actors | Borrower |
 | Goal | Borrower can browse the inventory of their friend |
 | Trigger | Borrower chooses the Inventory option when viewing a friend's profile |
-| Precondition |  Owner is a friend of Borrower, Owner's inventory exists, and Owner shares some of their items |
+| Precondition |  Owner is a friend of Borrower, Owner's inventory exists, and Owner has some items set to be publicly visible |
 | Postcondition | On success, the owner's inventory information is displayed |
 | Basic Flow | &nbsp;&nbsp;1. System displays Owner’s inventory of items that are publicly shared. |
-| Exceptions | &nbsp;&nbsp;1. If no items are publicly shared or the owner does not have any items in their inventory<br>&nbsp;&nbsp;1.1 System displays an error message and returns to the owner's profile |
-| Constraints | Borrower can only see friend(owner)'s item marked as public |
+| Exceptions | &nbsp;&nbsp;1. If no items are publicly shared or the owner does not have any items in their inventory<br>&nbsp;&nbsp;1.1 System displays no items |
+| Constraints | Borrower can only see friend(owner)'s items that are marked as public visibility |
 | Includes | BrowseInventoryByCategory, BrowseInventoryByTextQuery |
 | Related Artifacts | 03.01.01, 03.02.01 |
 
@@ -522,11 +522,11 @@
 | Use Case Name | <b>EditProfile</b> | 
 | Participating Actors | User |
 | Goal | User changes their profile information |
-| Trigger | User chooses the Edit Profile option |
-| Precondition | User has an account and User knows the information they want to change |
+| Trigger | User chooses the option to edit their profile |
+| Precondition | User has an account and knows the information they want to change |
 | Postcondition | On success, the user’s profile information is changed |
-| Basic Flow |<ol><li>System prompts User to enter new information.</li><li>User enters and submits new information.</li><li>System makes the changes on the user's profile.</li></ol> |
-| Exceptions | &nbsp;&nbsp;4. If the user does not enter new information<br>&nbsp;&nbsp;4.1. System does not make any changes to the information<br>&nbsp;&nbsp;4.2. System returns to step 1. |
+| Basic Flow |<ol><li>System displays the user's current profile information.</li><li>User modifies and submits the new information.</li><li>System changes the user's profile.</li></ol> |
+| Exceptions | &nbsp;&nbsp;3. If the user does not enter new information<br>&nbsp;&nbsp;3.1. System does not make any changes to the information<br>&nbsp;&nbsp;3.2. System returns to display the user's profile |
 | Extends | ViewPersonalProfile |
 | Related Artifacts | 10.02.01 |
 
