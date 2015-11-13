@@ -17,8 +17,7 @@
 ### Account:
 **Finish by Oct 29th 2015** - As an Owner and a Borrower we should be able to:
 * create an account that contains your information and inventory
-* have a login into the system with an unique username and also a password
-* be able to logout.
+* have a login into the system with an unique username
 
 ### Inventory:
 **Finish by Nov 2nd 2015** - As an Owner, I should be able to:
