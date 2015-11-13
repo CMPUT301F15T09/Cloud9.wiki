@@ -43,7 +43,7 @@
 
 - **zhirunn:**
   1. the app seems to crash if you try to make a user and include a space.
-  2. it seems redundant to be able to see your own username and the usernames of friends when you search     for a friend.
+  2. it seems redundant to be able to see your own username and the usernames of friends you already have when you search     for a friend.
   3. came across a bug with displaying users (fixed by shuming2).
 
 #### Issue?
