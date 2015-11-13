@@ -1,3 +1,8 @@
+### Navigate this page:
+1. [Week 2](#9-15112015)
+2. [Week 3](#16-22112015)
+3. [Week 4](#23-30112015)
+
 ## 9-15/11/2015
 - **ayunita:**
   1. working on search item / browse friends' inventories.
