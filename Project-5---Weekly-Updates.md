@@ -15,7 +15,10 @@
 - **shikitan:**
 
 - **shuming2:**
-
+  1. solved the item detail page problem.
+  2. finished item edition coding.
+  3. solved item list refreshing problem.
+  4. fixed the search size bug.
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
