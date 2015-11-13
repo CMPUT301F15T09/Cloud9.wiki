@@ -24,6 +24,7 @@
 - **zhirunn:**
   1. working on adding images and displaying images for an inventory item.
   2. created a bunch of usernames/inventory items for testing.
+
 #### Issue?
 
 ## 16-22/11/2015
@@ -44,6 +45,7 @@
   1. the app seems to crash if you try to make a user and include a space.
   2. it seems redundant to be able to see your own username and the usernames of friends when you search     for a friend.
   3. came across a bug with displaying users (fixed by shuming2).
+
 #### Issue?
 
 ## 23-30/11/2015
