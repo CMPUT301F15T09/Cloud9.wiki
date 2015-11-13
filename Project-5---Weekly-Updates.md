@@ -1,0 +1,54 @@
+## 9-15/11/2015
+- **ayunita:**
+  1. working on search item / browse friends' inventories.
+  2. modified user interface for "add item" and "market".
+  3. fixed "remove friend" bug.
+- **Drblake:**
+
+- **garyscary:**
+  
+- **shikitan:**
+
+- **shuming2:**
+
+- **theresa-cy-ngo:**
+
+- **zhirunn:**
+
+#### Issue?
+
+## 16-22/11/2015
+
+- **ayunita:**
+
+- **Drblake:**
+
+- **garyscary:**
+  
+- **shikitan:**
+
+- **shuming2:**
+
+- **theresa-cy-ngo:**
+
+- **zhirunn:**
+
+#### Issue?
+
+## 23-30/11/2015
+
+- **ayunita:**
+
+- **Drblake:**
+
+- **garyscary:**
+  
+- **shikitan:**
+
+- **shuming2:**
+
+- **theresa-cy-ngo:**
+
+- **zhirunn:**
+
+#### Issue?
