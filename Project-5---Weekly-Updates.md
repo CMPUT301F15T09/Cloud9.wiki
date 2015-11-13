@@ -20,7 +20,9 @@
   3. solved item list refreshing problem.
   4. fixed the search size bug.
 - **theresa-cy-ngo:**
-
+  1. worked on user interface for the item detail page.
+  2. worked a bit on the item detail code.
+  3. updated the use cases for login, friends, and inventory.
 - **zhirunn:**
   1. working on adding images and displaying images for an inventory item.
   2. created a bunch of usernames/inventory items for testing.
