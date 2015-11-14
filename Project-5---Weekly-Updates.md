@@ -5,9 +5,10 @@
 
 ## 9-15/11/2015
 - **ayunita:**
-  1. working on search item / browse friends' inventories.
+  1. working on search item / browse friends' inventories (Market).
   2. modified user interface for "add item" and "market".
   3. fixed "remove friend" bug.
+  4. working on javadoc.
 - **Drblake:**
 
 - **garyscary:**
