@@ -23,6 +23,8 @@
 - **theresa-cy-ngo:**
   1. worked on user interface for the item detail page.
   2. worked a bit on the item detail code.
+  3. updated use cases on wiki page (for login, friends, and inventory implementations).
+  4. quality checked javadoc.
 - **zhirunn:**
   1. working on adding images and displaying images for an inventory item.
   2. created a bunch of usernames/inventory items for testing.
