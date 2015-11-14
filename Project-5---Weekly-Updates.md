@@ -14,6 +14,8 @@
 - **garyscary:**
   
 - **shikitan:**
+  1. working on printing price with 2 decimal places
+  2. working on offline
 
 - **shuming2:**
   1. solved the item detail page problem.
