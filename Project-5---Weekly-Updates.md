@@ -16,12 +16,13 @@
 - **shikitan:**
   1. working on printing price with 2 decimal places
   2. working on offline
-
 - **shuming2:**
   1. solved the item detail page problem.
   2. finished item edition coding.
   3. solved item list refreshing problem.
-  4. fixed the search size bug.
+  4. finished search in inventory.
+  5. fixed bug of search.
+  6. finished JUnit test for ProfileActivity and EditProfileActivity.
 - **theresa-cy-ngo:**
   1. worked on user interface for the item detail page.
   2. worked a bit on the item detail code.
