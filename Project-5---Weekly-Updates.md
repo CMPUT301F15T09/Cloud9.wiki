@@ -8,6 +8,7 @@
 - **ayunita:**
 
 - **Drblake:**
+  1. created accounts and basic item testing
 
 - **garyscary:**
   
@@ -18,6 +19,7 @@
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
+  1. created accounts and basic item testing
 
 #### Issue?
   1. makeTrade issue (intent problem).
@@ -27,7 +29,7 @@
 - **ayunita:**
 
 - **Drblake:**
-  1. created accounts and basic item testing
+
 - **garyscary:**
   1. created accounts and basic item testing
 - **shikitan:**
@@ -37,7 +39,6 @@
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
-  1. created accounts and basic item testing
 
 #### Issue?
 
