@@ -20,6 +20,7 @@
 - **zhirunn:**
 
 #### Issue?
+  1. makeTrade issue (intent problem).
 
 ## 23-30/11/2015
 
