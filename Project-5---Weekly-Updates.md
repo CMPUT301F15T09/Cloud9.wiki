@@ -72,7 +72,7 @@
   4. quality checked javadoc.
   5. working on photographs requirements.
 - **zhirunn:**
-  1. working on adding images and displaying images for an inventory item.
+  1. working on adding images and displaying images for an inventory item (gallery).
   2. created a bunch of usernames/inventory items for testing.
   3. rounding
   4. edit photo saving
