@@ -6,6 +6,7 @@
 ## 16-22/11/2015
 
 - **ayunita:**
+  1. working on trade.
 
 - **Drblake:**
   1. created accounts and basic item testing
