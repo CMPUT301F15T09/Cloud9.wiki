@@ -27,9 +27,9 @@
 - **ayunita:**
 
 - **Drblake:**
-
+  1. created accounts and basic item testing
 - **garyscary:**
-  
+  1. created accounts and basic item testing
 - **shikitan:**
 
 - **shuming2:**
@@ -37,6 +37,7 @@
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
+  1. created accounts and basic item testing
 
 #### Issue?
 
@@ -48,9 +49,12 @@
   4. working on javadoc.
   5. working on photographs requirements.
 - **Drblake:**
-
+  1. created cloning button/function
+  2. rounding
+  3. edit photo saving
 - **garyscary:**
-  
+  1. rounding
+  2. edit photo saving
 - **shikitan:**
   1. working on printing price with 2 decimal places
   2. working on offline
@@ -70,6 +74,8 @@
 - **zhirunn:**
   1. working on adding images and displaying images for an inventory item.
   2. created a bunch of usernames/inventory items for testing.
+  3. rounding
+  4. edit photo saving
 
 #### Issue?
   1. the app seems to crash if you try to make a user and include a space.
