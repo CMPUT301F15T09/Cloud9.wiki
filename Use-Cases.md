@@ -1,5 +1,5 @@
 ### Navigate this page:
-1. [UC-Account](#account)
+1. [UC-User](#user)
 2. [UC-Inventory](#inventory)
 3. [UC-Friends](#friends)
 4. [UC-Browse/Search Inventories of Friends](#browsesearch-inventories-of-friends)
@@ -8,7 +8,7 @@
 7. [UC-Offline Behaviour](#offline-behaviour)
 8. [UC-Configuration](#configuration)
 
-# Account
+# User
 |1||
 |---|---|
 | Use Case Name | <b>CreateAccount</b> |
