@@ -35,19 +35,6 @@
 | Extends | CreateAccount, Logout |
 | Related Artifacts | 11.02.01 |
 
-
-| 3| |
-|---|---|
-| Use Case Name | <b>Logout</b> |
-| Participating Actors | User |
-| Goal | User is logged out from the application |
-| Trigger | User is chooses to logout |
-| Precondition | User is logged in |
-| Postcondition | User is logged out |
-| Basic Flow |<ol><li>System displays a logout prompt.</li><li>User chooses to logout from the application.</li><li>System logs the user out and sends user to login page.</li></ol>
-| Exceptions | |
-| Related Artifacts | 11.03.01 |
-
 [Top](#navigate-this-page)
 ***
 # Inventory
