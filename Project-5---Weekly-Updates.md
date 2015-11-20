@@ -16,7 +16,7 @@
 - **shikitan:**
 
 - **shuming2:**
-
+  1. finished JUnit test for previous part
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
