@@ -22,7 +22,7 @@
 | Constraints | Username is unique |
 | Related Artifacts | 11.01.01 |
 
-| 2| |
+|2| |
 |---|---|
 | Use Case Name | <b>Login</b> |
 | Participating Actors | User |
@@ -38,9 +38,9 @@
 [Top](#navigate-this-page)
 ***
 # Inventory
-|4| |
+|3| |
 |---|---|
-| Use Case Name | <b>AddItemToInventory</b> |
+| Use Case Name | <b>AddItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner adds a new item to their inventory |
 | Trigger | Owner chooses to add a new item to their inventory while viewing their inventory |
@@ -51,9 +51,9 @@
 | Includes | SetItemVisibility, SetItemCategory |
 | Related Artifacts | 01.01.01 |
 
-|5| |
+|4| |
 |---|---|
-| Use Case Name | <b>EditInventoryItem</b> |
+| Use Case Name | <b>EditItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner changes the inventory item information |
 | Trigger | Owner is viewing one of their own item's details and chooses to modify it |
@@ -64,9 +64,9 @@
 | Includes | SetItemVisibility, SetItemCategory |
 | Related Artifacts | 01.01.01,  01.04.01 |
 
-|6| |
+|5| |
 |---|---|
-| Use Case Name | <b>RemoveInventoryItem</b> |
+| Use Case Name | <b>RemoveItem</b> |
 | Participating Actors | Owner |
 | Goal | Owner deletes the inventory item |
 | Trigger | Owner chooses an item to be removed from the inventory |
@@ -77,7 +77,7 @@
 | Includes | DeclineTrade |
 | Related Artifacts | 01.01.01, 01.05.01 |
 
-|7| |
+|6| |
 |---|---|
 | Use Case Name | <b>ViewInventory</b> |
 | Participating Actors | Owner |
@@ -90,7 +90,7 @@
 | Extends | ViewItem |
 | Related Artifacts | 01.02.01 |
 
-|8| |
+|7| |
 |---|---|
 | Use Case Name | <b>ViewItem</b> |
 | Participating Actors | Owner |
@@ -102,7 +102,7 @@
 | Exceptions | |
 | Related Artifacts | 01.03.01 |
 
-|9| |
+|8| |
 |---|---|
 | Use Case Name | <b>SetItemVisibility</b> |
 | Participating Actors | Owner |
@@ -114,7 +114,7 @@
 | Exceptions | |
 | Related Artifacts | 01.03.01, 03.02.01 |
 
-|10| |
+|9| |
 |---|---|
 | Use Case Name | <b>SetItemCategory</b> |
 | Participating Actors | Owner |
@@ -130,7 +130,7 @@
 ***
 
 # Friends
-|11| |
+|10| |
 |---|---|
 | Use Case Name | <b>SearchUsername</b> |
 | Participating Actors | Owner |
@@ -142,7 +142,7 @@
 | Exceptions | &nbsp;&nbsp;3. If there are no users that match the query<br>&nbsp;&nbsp;3.1. System displays no users |
 | Related Artifacts | 02.01.01 |
 
-|12| |
+|11| |
 |---|---|
 | Use Case Name | <b>AddFriend</b> |
 | Participating Actors | Owner (primary), User |
@@ -154,7 +154,7 @@
 | Exceptions | |
 | Related Artifacts | 02.02.01 |
 
-|13| |
+|12| |
 |---|---|
 | Use Case Name | <b>RemoveFriend</b> |
 | Participating Actors | Owner (primary), User |
@@ -166,7 +166,7 @@
 | Exceptions | |
 | Related Artifacts | 02.03.01 |
 
-|14| |
+|13| |
 |---|---|
 | Use Case Name | <b>ViewPersonalProfile</b> |
 | Participating Actors | Owner or Borrower |
@@ -178,7 +178,7 @@
 | Exceptions | |
 | Related Artifacts | 02.04.01 |
 
-|15| |
+|14| |
 |---|---|
 | Use Case Name | <b>ViewOtherProfile</b> |
 | Participating Actors | Owner or Borrower (primary), User |
@@ -194,7 +194,7 @@
 ***
 
 # Browse/Search Inventories of Friends
-|16| |
+|15| |
 |---|---|
 | Use Case Name | <b>SearchFriendInventory</b> |
 | Participating Actors | Borrower |
@@ -208,7 +208,7 @@
 | Includes | BrowseInventoryByCategory, BrowseInventoryByTextQuery |
 | Related Artifacts | 03.01.01, 03.02.01 |
 
-|17| |
+|16| |
 |---|---|
 | Use Case Name | <b>BrowseInventoryByCategory</b> |
 | Participating Actors | Borrower |
@@ -221,7 +221,7 @@
 | Constraints | Borrower can only see friend(owner)'s item marked as public |
 | Related Artifacts | 03.01.02, 03.02.01 |
 
-|18| |
+|17| |
 |---|---|
 | Use Case Name | <b>BrowseInventoryByTextQuery</b> |
 | Participating Actors | Borrower |
@@ -238,7 +238,7 @@
 ***
 
 # Trade with Friends
-|19| |
+|18| |
 |---|---|
 | Use Case Name | <b>OfferTradeWithFriends</b> |
 | Participating Actors | Borrower (primary), Owner |
@@ -250,7 +250,7 @@
 | Exceptions |  |
 | Related Artifacts | 04.01.01 |
 
-|20| |
+|19| |
 |---|---|
 | Use Case Name | <b>GetTradeNotifications</b> |
 | Participating Actors | Owner|
@@ -263,7 +263,7 @@
 | Includes | |
 | Related Artifacts | 04.02.01 |
 
-|21| |
+|20| |
 |---|---|
 | Use Case Name | <b>AcceptTrade</b> |
 | Participating Actors | Owner|
@@ -276,7 +276,7 @@
 | Includes | EmailTradeInfo |
 | Related Artifacts | 04.03.01 |
 
-|22| |
+|21| |
 |---|---|
 | Use Case Name | <b>DeclineTrade</b> |
 | Participating Actors | Owner|
@@ -289,7 +289,7 @@
 | Includes | |
 | Related Artifacts | 04.03.01 |
 
-|23| |
+|22| |
 |---|---|
 | Use Case Name | <b>OfferCounterTrade</b> |
 | Participating Actors | Owner |
@@ -301,7 +301,7 @@
 | Exceptions | |
 | Related Artifacts | 04.04.01 |
 
-|24| |
+|23| |
 |---|---|
 | Use Case Name | <b>EditTrade</b> |
 | Participating Actors | Owner or borrower|
@@ -314,7 +314,7 @@
 | Includes | |
 | Related Artifacts | 04.05.01 |
 
-|25| |
+|24| |
 |---|---|
 | Use Case Name | <b>DeleteTrade</b> |
 | Participating Actors | Borrower |
@@ -327,7 +327,7 @@
 | Includes | |
 | Related Artifacts | 04.06.01 |
 
-|26| |
+|25| |
 |---|---|
 | Use Case Name | <b>EmailTradeInfo</b> |
 | Participating Actors | Owner (primary), borrower |
@@ -340,7 +340,7 @@
 | Includes |  |
 | Related Artifacts | 04.07.01 |
 
-|27| |
+|26| |
 |---|---|
 | Use Case Name | <b>BrowsePastTrades</b> |
 | Participating Actors | Owner or Borrower |
@@ -353,7 +353,7 @@
 | Includes | |
 | Related Artifacts | 04.08.01, 04.09.01 |
 
-|28| |
+|27| |
 |---|---|
 | Use Case Name | <b>BrowseCurrentTrades</b> |
 | Participating Actors | Owner or Borrower|
@@ -366,7 +366,7 @@
 | Includes | |
 | Related Artifacts | 04.08.01, 04.09.01 |
 
-|29| |
+|28| |
 |---|---|
 | Use Case Name | <b>BrowseMySentTrades</b> |
 | Participating Actors | Owner or Borrower|
@@ -379,7 +379,7 @@
 | Includes | |
 | Related Artifacts | 04.08.01, 04.09.01 |
 
-|30| |
+|29| |
 |---|---|
 | Use Case Name | <b>BrowseTradesOfferedToMe</b> |
 | Participating Actors | Owner or Borrower|
@@ -396,7 +396,7 @@
 ***
 
 # Photographs of Items
-| 31 | |
+|30| |
 |---|---|
 | Use Case Name | <b>AttachItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -409,7 +409,7 @@
 | Constraints | Image file must be under 65536 bytes in size |
 | Related Artifacts | 06.01.01, 06.04.01 |
 
-| 32| |
+|31| |
 |---|---|
 | Use Case Name | <b>ViewItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -422,7 +422,7 @@
 | Extends | DeleteItemPhotograph |
 | Related Artifacts | 06.02.01 |
 
-| 33| |
+|32| |
 |---|---|
 | Use Case Name | <b>DeleteItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -434,7 +434,7 @@
 | Exceptions | |
 | Related Artifacts | 06.03.01 |
 
-| 34 | |
+|33| |
 |---|---|
 | Use Case Name | <b>EnablePhotographDownload</b> |
 | Participating Actors | User |
@@ -446,7 +446,7 @@
 | Exceptions | |
 | Related Artifacts | 06.05.01, 10.01.01 |
 
-| 35 | |
+|34| |
 |---|---|
 | Use Case Name | <b>DisablePhotographDownload</b> |
 | Participating Actors | User |
@@ -462,7 +462,7 @@
 ***
 
 # Offline Behaviour
-| 36| |
+|35| |
 |---|---|
 | Use Case Name | <b>MakeInventoryItemsOffline</b> |
 | Participating Actors | Owner |
@@ -475,7 +475,7 @@
 | Includes | AddItemToInventory |
 | Related Artifacts | 09.01.01 |
 
-| 37| |
+|36| |
 |---|---|
 | Use Case Name | <b>MakeTradeOffline</b> |
 | Participating Actors | Borrower |
@@ -488,7 +488,7 @@
 | Includes | OfferTradeWithFriends, DeleteTrade |
 | Related Artifacts | 09.02.01 |
 
-| 38| |
+|37| |
 |---|---|
 | Use Case Name | <b>BrowseFriendInventoryOffline</b> |
 | Participating Actors | Borrower |
@@ -504,7 +504,7 @@
 ***
 
 # Configuration
-| 39| |
+|38| |
 |---|---|
 | Use Case Name | <b>EditProfile</b> | 
 | Participating Actors | User |
