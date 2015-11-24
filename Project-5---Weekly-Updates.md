@@ -18,6 +18,8 @@
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
+  1. added an alternative method to delete friend
+  2. miscellaneous bug finding
 
 #### Issue?
 
