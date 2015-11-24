@@ -18,6 +18,6 @@ The following user stories have been affected or changed:
 <br><br>
 Our definitions of trade states:
 <br>
-<ol>Completed Trade - Trades that have been accepted and the items have been traded. These do not include declined trades.</ol>
-<ol>Current Trade - Trades that are pending/offered or accepted but the items have yet to be traded.</ol>
-<ol>Past Trade - Trades that have been accepted or declined.</ol>
+<ol><b>Completed Trade</b> - Trades that have been accepted and the items have been traded. These do not include declined trades.</ol>
+<ol><b>Current Trade</b> - Trades that are pending/offered or accepted but the items have yet to be traded.</ol>
+<ol><b>Past Trade</b> - Trades that have been accepted or declined.</ol>
