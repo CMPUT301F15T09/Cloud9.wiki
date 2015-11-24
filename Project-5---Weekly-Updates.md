@@ -36,7 +36,7 @@
 - **shikitan:**
 
 - **shuming2:**
-
+  1. fixed bugs of searchUsers and offerTrade from friend's inventory
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
