@@ -4,15 +4,16 @@ Since we are using gift cards for our application, the item will not have a "Bor
 <br><br>
 The following user stories have been affected or changed:
 <br>
-<ol>US04.10.01: "As an owner, I can set a trade to complete when the borrower returns the item and the item is now available again".
+<ol><b>US04.10.01:</b> "As an owner, I can set a trade to complete when the borrower returns the item and the item is now available again".
 <ol>-The owner will be able to set the trade to complete once the trade is made. We will not have to worry about the items being returned. </ol>
 </ol>
-<ol>US04.11.01: "As an owner or borrower, a trade is considered current and in-progress when the item is borrowed."
+<ol><b>US04.11.01:</b> "As an owner or borrower, a trade is considered current and in-progress when the item is borrowed."
 <ol>-This user story does not apply since the item is never in a "borrowed" state.</ol>
 </ol>
-<ol>US04.12.01: "As an owner or borrower, I should be able to browse in-progress trades, and complete trades."
+<ol><b>US04.12.01:</b> "As an owner or borrower, I should be able to browse in-progress trades, and complete trades."
 <ol>-The owner and borrower will be able to view completed trades, but in-progress trades will not exist.</ol>
 </ol>
+<br>
 <b>TLDR: We have no "In-progress" trade state so don't worry about it or use it.</b>
 <br><br>
 Our definitions of trade states:
