@@ -3,6 +3,24 @@
 2. [Week 4](#23-30112015)
 3. [Week 2](#9-15112015)
 
+## 23-30/11/2015
+
+- **ayunita:**
+
+- **Drblake:**
+
+- **garyscary:**
+  1. created accounts and basic item testing
+- **shikitan:**
+
+- **shuming2:**
+  1. fixed bugs of searchUsers and offerTrade from friend's inventory
+- **theresa-cy-ngo:**
+
+- **zhirunn:**
+
+#### Issue?
+
 ## 16-22/11/2015
 
 - **ayunita:**
@@ -24,24 +42,6 @@
 
 #### Issue?
   1. makeTrade issue (intent problem).
-
-## 23-30/11/2015
-
-- **ayunita:**
-
-- **Drblake:**
-
-- **garyscary:**
-  1. created accounts and basic item testing
-- **shikitan:**
-
-- **shuming2:**
-  1. fixed bugs of searchUsers and offerTrade from friend's inventory
-- **theresa-cy-ngo:**
-
-- **zhirunn:**
-
-#### Issue?
 
 ## 9-15/11/2015
 - **ayunita:**
@@ -80,6 +80,6 @@
   4. edit photo saving
 
 #### Issue?
-  1. the app seems to crash if you try to make a user and include a space.
-  2. it seems redundant to be able to see your own username and the usernames of friends you already have when you search for a friend.
+  1. the app seems to crash if you try to make a user and include a space (fixed by shuming2).
+  2. it seems redundant to be able to see your own username and the usernames of friends you already have when you search for a friend (fixed by shuming2).
   3. came across a bug with displaying users (fixed by shuming2).
