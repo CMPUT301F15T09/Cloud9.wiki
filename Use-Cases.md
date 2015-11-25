@@ -7,6 +7,8 @@
 6. [UC-Photographs of Items](#photographs-of-items)
 7. [UC-Offline Behaviour](#offline-behaviour)
 8. [UC-Configuration](#configuration)
+9. [UC-Top Traders](#top-traders)
+10. [UC-Item Cloning](#item-cloning)
 
 # User
 |1||
@@ -392,11 +394,36 @@
 | Includes | BrowseCurrentTrade, BrowsePastTrade |
 | Related Artifacts | 04.08.01, 04.09.01 |
 
+|30| |
+|---|---|
+| Use Case Name | <b>SetTradeToComplete</b> |
+| Participating Actors | Owner |
+| Goal | Owner sets the trade to the completed status |
+| Trigger | Owner viewing the trade details and chooses to set the trade to complete |
+| Precondition |  The trade exists and the owner and borrower have completed the trade |
+| Postcondition | On success, the trade is set to complete |
+| Basic Flow | <ol><li>  System displays the trade information to the owner.</li><li>Owner sets the trade status to complete.</li><li>System sets the trade to complete and adds it to the owner's Completed Trades history.</li></ol> |
+| Exceptions |  |
+| Related Artifacts | 04.10.01 |
+
+|31| |
+|---|---|
+| Use Case Name | <b>BrowseCompleteTrades</b> |
+| Participating Actors | Owner or Borrower |
+| Goal | Owner or Borrower’s trades that were completed are displayed |
+| Trigger | Owner or Borrower can choose to view their completed trades |
+| Precondition | Owner or Borrower has completed trades |
+| Postcondition | On success, Owner or Borrower's completed trades are displayed |
+| Basic Flow | <ol><li>  System displays the owner or borrower's completed trades.</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the owner or borrower has no completed trades<br>&nbsp;&nbsp;1.1. System displays an error message and returns to the main history |
+| Includes | BrowsePastTrade |
+| Related Artifacts | 04.12.01 |
+
 [Top](#navigate-this-page)
 ***
 
 # Photographs of Items
-|30| |
+|32| |
 |---|---|
 | Use Case Name | <b>AttachItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -409,7 +436,7 @@
 | Constraints | Image file must be under 65536 bytes in size |
 | Related Artifacts | 06.01.01, 06.04.01 |
 
-|31| |
+|33| |
 |---|---|
 | Use Case Name | <b>ViewItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -422,7 +449,7 @@
 | Extends | DeleteItemPhotograph |
 | Related Artifacts | 06.02.01 |
 
-|32| |
+|34| |
 |---|---|
 | Use Case Name | <b>DeleteItemPhotograph</b> |
 | Participating Actors | Owner |
@@ -434,7 +461,7 @@
 | Exceptions | |
 | Related Artifacts | 06.03.01 |
 
-|33| |
+|35| |
 |---|---|
 | Use Case Name | <b>EnablePhotographDownload</b> |
 | Participating Actors | User |
@@ -446,7 +473,7 @@
 | Exceptions | |
 | Related Artifacts | 06.05.01, 10.01.01 |
 
-|34| |
+|36| |
 |---|---|
 | Use Case Name | <b>DisablePhotographDownload</b> |
 | Participating Actors | User |
@@ -462,7 +489,7 @@
 ***
 
 # Offline Behaviour
-|35| |
+|37| |
 |---|---|
 | Use Case Name | <b>MakeInventoryItemsOffline</b> |
 | Participating Actors | Owner |
@@ -475,7 +502,7 @@
 | Includes | AddItemToInventory |
 | Related Artifacts | 09.01.01 |
 
-|36| |
+|38| |
 |---|---|
 | Use Case Name | <b>MakeTradeOffline</b> |
 | Participating Actors | Borrower |
@@ -488,7 +515,7 @@
 | Includes | OfferTradeWithFriends, DeleteTrade |
 | Related Artifacts | 09.02.01 |
 
-|37| |
+|39| |
 |---|---|
 | Use Case Name | <b>BrowseFriendInventoryOffline</b> |
 | Participating Actors | Borrower |
@@ -504,7 +531,7 @@
 ***
 
 # Configuration
-|38| |
+|40| |
 |---|---|
 | Use Case Name | <b>EditProfile</b> | 
 | Participating Actors | User |
@@ -516,6 +543,38 @@
 | Exceptions | &nbsp;&nbsp;3. If the user does not enter new information<br>&nbsp;&nbsp;3.1. System does not make any changes to the information<br>&nbsp;&nbsp;3.2. System returns to display the user's profile |
 | Extends | ViewPersonalProfile |
 | Related Artifacts | 10.02.01 |
+
+[Top](#navigate-this-page)
+***
+
+# Top Traders
+|41| |
+|---|---|
+| Use Case Name | <b>ViewTopTraders</b> | 
+| Participating Actors | User |
+| Goal | User views the top traders on their friend list |
+| Trigger | User chooses to view the top traders in their friend list |
+| Precondition | User has friends and the user's friends have made trades |
+| Postcondition | On success, the user's top traders are displayed |
+| Basic Flow |<ol><li>System displays top traders on the user's friend list.</li></ol> |
+| Exceptions | &nbsp;&nbsp;1. If the user has no friends on their friend list<br>&nbsp;&nbsp;1.1. System displays and error message and returns to the user's friend list |
+| Related Artifacts | 12.01.01 |
+
+[Top](#navigate-this-page)
+***
+
+# Item Cloning
+|42| |
+|---|---|
+| Use Case Name | <b>CloneItem</b> | 
+| Participating Actors | Owner |
+| Goal | Owner clones another user's item into the owner's inventory |
+| Trigger | Owner chooses to clone an item while viewing another user's item |
+| Precondition | Owner owns the item and User has the item set to be viewed publicly |
+| Postcondition | On success, the owner has the cloned item in their inventory |
+| Basic Flow |<ol><li>System creates a copy of the item and adds it to the owner's inventory.</li></ol> |
+| Exceptions |  |
+| Related Artifacts | 13.01.01 |
 
 [Top](#navigate-this-page)
 ***
