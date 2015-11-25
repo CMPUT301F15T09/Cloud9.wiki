@@ -6,6 +6,7 @@
 ## 23-30/11/2015
 
 - **ayunita:**
+  1. working on record.
 
 - **Drblake:**
 
@@ -24,6 +25,7 @@
   2. miscellaneous bug finding
 
 #### Issue?
+See under issue and wiki IMPORTANT INFORMATION!
 
 ## 16-22/11/2015
 
