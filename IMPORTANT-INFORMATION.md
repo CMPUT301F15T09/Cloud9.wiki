@@ -30,5 +30,5 @@ In other words, the sequence for the trade states are as follows:
 </ol>
 <ol><b>Past</b> Trades:
 <ol><b>Declined</b> - If Owner declines the trade, then <b>Owner and Borrower</b> will have a <b>declined</b> trade (the trade is still declined when the owner offers a counter trade).</ol>
-<ol><b>Completed</b>- If the Owner accepts the trade, and after Owner and Borrower trades their items, then the Owner can set the trade to complete. The <b>Owner and Borrower</b> will then have a <b>completed</b> trade. A trade is only considered complete when the owner accepts the trade AND the items are traded. A <b>declined</b> trade is NOT a <b>completed</b> trade.</ol>
+<ol><b>Completed</b>- If the Owner accepts the trade, and after Owner and Borrower trades their items, then the Owner can set the trade to complete. The <b>Owner and Borrower</b> will then have a <b>completed</b> trade. A trade is only considered complete when the owner accepts the trade AND the items are traded. A <b>declined</b> trade is NOT a <b>completed</b> trade. Note that a completed trade is also still an <b>accepted</b> trade (technically speaking).</ol>
 </ol>
