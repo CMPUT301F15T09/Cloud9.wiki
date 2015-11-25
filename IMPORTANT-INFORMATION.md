@@ -21,3 +21,14 @@ Our definitions of trade states:
 <ol><b>Completed Trade</b> - Trades that have been accepted and the items have been traded. These do not include declined trades.</ol>
 <ol><b>Current Trade</b> - Trades that are pending/offered or accepted but the items have yet to be traded.</ol>
 <ol><b>Past Trade</b> - Trades that have been accepted or declined.</ol>
+<br>
+In other words, the sequence for the trade states are as follows:
+<br>
+<ol><b>Current</b> Trades:
+<ol><b>Pending</b> and <b>Offered</b> - Borrower offers a trade to the Owner. <b>Borrower</b> has a <b>pending</b> trade and <b>Owner</b> has an <b>offered</b> trade.</ol>
+<ol><b>Accepted</b>- If Owner accepts the trade, then <b>Owner and Borrower</b> will have an <b>accepted</b> trade.</ol>
+</ol>
+<ol><b>Past</b> Trades:
+<ol><b>Declined</b> - If Owner declines the trade, then <b>Owner and Borrower</b> will have a <b>declined</b> trade (the trade is still declined when the owner offers a counter trade).</ol>
+<ol><b>Completed</b>- If the Owner accepts the trade, and after Owner and Borrower trades their items, then the Owner can set the trade to complete. The <b>Owner and Borrower</b> will then have a <b>completed</b> trade. A trade is only considered complete when the owner accepts the trade AND the items are traded. A <b>declined</b> trade is NOT a <b>completed</b> trade.</ol>
+</ol>
