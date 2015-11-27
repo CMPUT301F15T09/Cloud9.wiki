@@ -16,8 +16,7 @@
 
 - **shuming2:**
   1. fixed bugs of searchUsers and offerTrade from friend's inventory
-  2. finished notification part
-  3. finished accepting or declining trades
+  2. finished notification, accepting or declining trades, counter trade, trade detail
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
