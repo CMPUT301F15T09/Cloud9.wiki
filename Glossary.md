@@ -19,6 +19,9 @@ Shows the request of adding a friend or receiving a trade.
 #### Profile
 Records user's location and contact info.
 
+#### Top Traders
+Friends that have made the most trades.
+
 #### Trade
 A transaction between users where an exchange of items occur.
 
@@ -27,6 +30,27 @@ A transaction between users where an exchange of items occur.
 
 #####&nbsp;&nbsp;&nbsp;&nbsp;Counter Trade
 &nbsp;&nbsp;&nbsp;&nbsp;An owner receiving a trade being able to select different items to trade.
+
+#### Trade Status
+The condition of a trade at the present point in time.
+
+#####&nbsp;&nbsp;&nbsp;&nbsp;Accepted Trade
+&nbsp;&nbsp;&nbsp;&nbsp;A trade that has been accepted by the owner. If it is still a Current Trade, the items have not been physically traded yet.
+
+#####&nbsp;&nbsp;&nbsp;&nbsp;Completed Trade
+&nbsp;&nbsp;&nbsp;&nbsp;A trade that has been accepted by the owner and the items have successfully been traded.
+
+#####&nbsp;&nbsp;&nbsp;&nbsp;Current Trade
+&nbsp;&nbsp;&nbsp;&nbsp;A trade that is either pending/offered or has been accepted but the items have not been traded yet.
+
+#####&nbsp;&nbsp;&nbsp;&nbsp;Declined Trade
+&nbsp;&nbsp;&nbsp;&nbsp;A trade that has been declined by the owner.
+
+#####&nbsp;&nbsp;&nbsp;&nbsp;Offered Trade
+&nbsp;&nbsp;&nbsp;&nbsp;A trade that has been offered to the owner and is waiting for the owner's response.
+
+#####&nbsp;&nbsp;&nbsp;&nbsp;Pending Trade
+&nbsp;&nbsp;&nbsp;&nbsp;A trade that has been offered by the borrower and is waiting for a response from the owner.
 
 #### User
 An individual who utilizes the TradioGC app.
