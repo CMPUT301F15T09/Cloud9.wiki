@@ -1,1 +1,1 @@
-![Class diagram](https://github.com/CMPUT301F15T09/Cloud9/blob/yunita/docs/uml/UML_Project_4.jpg?raw=true)
+![Class diagram](https://raw.githubusercontent.com/CMPUT301F15T09/Cloud9/yunita3/docs/uml/tradiogc_uml.jpg)
