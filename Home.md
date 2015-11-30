@@ -1,1 +1,1 @@
-Welcome to the Cloud9 wiki!
+![tradiogc logo](https://github.com/CMPUT301F15T09/Cloud9/raw/yunita/TradioGC/app/src/main/res/mipmap-hdpi/logo.png?raw=true)
