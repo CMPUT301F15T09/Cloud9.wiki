@@ -7,6 +7,8 @@
 
 - **ayunita:**
   1. working on record.
+  2. working on use case and UI test.
+  3. working on class diagram.
 
 - **Drblake:**
 
