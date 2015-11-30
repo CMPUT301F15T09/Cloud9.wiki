@@ -22,9 +22,11 @@
 
 - **shuming2:**
   1. fixed bugs of searchUsers and offerTrade from friend's inventory
-  2. finished notification, accepting or declining trades, counter trade, trade detail
+  2. finished notification and trade requirements
+  3. worked on fixing small bugs
 
 - **theresa-cy-ngo:**
+ 
 
 - **zhirunn:**
   1. added an alternative method to delete friend
