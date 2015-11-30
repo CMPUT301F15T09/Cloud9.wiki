@@ -22,6 +22,7 @@
 - **zhirunn:**
   1. added an alternative method to delete friend
   2. miscellaneous bug finding
+  3. created the app trailer
 
 #### Issue?
 See under issue and wiki IMPORTANT INFORMATION!
