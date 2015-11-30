@@ -45,11 +45,14 @@ See under issue and wiki IMPORTANT INFORMATION!
   1. created accounts and basic item testing
 
 - **garyscary:**
+  1. working on photographs requirements
   
 - **shikitan:**
+  1. working on offline behvaior requirements
 
 - **shuming2:**
   1. finished JUnit test for previous part
+
 - **theresa-cy-ngo:**
 
 - **zhirunn:**
