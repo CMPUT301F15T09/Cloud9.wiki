@@ -67,22 +67,27 @@ See under issue and wiki IMPORTANT INFORMATION!
   1. makeTrade issue (intent problem).
 
 ## 9-15/11/2015
+
 - **ayunita:**
   1. working on search item / browse friends' inventories (Market).
   2. modified user interface for "add item" and "market".
   3. fixed "remove friend" bug.
   4. working on javadoc.
   5. working on photographs requirements.
+
 - **Drblake:**
   1. created cloning button/function
   2. rounding
   3. edit photo saving
+
 - **garyscary:**
   1. rounding
   2. edit photo saving
+
 - **shikitan:**
   1. working on printing price with 2 decimal places
   2. working on offline
+
 - **shuming2:**
   1. solved the item detail page problem.
   2. finished item edition coding.
@@ -90,12 +95,14 @@ See under issue and wiki IMPORTANT INFORMATION!
   4. finished search in inventory.
   5. fixed bug of search.
   6. finished JUnit test for ProfileActivity and EditProfileActivity.
+
 - **theresa-cy-ngo:**
   1. worked on user interface for the item detail page.
   2. worked a bit on the item detail code.
   3. updated use cases on wiki page (for login, friends, and inventory).
   4. quality checked javadoc.
   5. working on photographs requirements.
+
 - **zhirunn:**
   1. working on adding images and displaying images for an inventory item (gallery).
   2. created a bunch of usernames/inventory items for testing.
