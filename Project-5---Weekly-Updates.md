@@ -26,7 +26,10 @@
   3. worked on fixing small bugs
 
 - **theresa-cy-ngo:**
- 
+  1. worked on trades
+  2. updated javadoc
+  3. created demo
+  4. worked on wiki page and clarifying new requirements
 
 - **zhirunn:**
   1. added an alternative method to delete friend
@@ -55,6 +58,7 @@ See under issue and wiki IMPORTANT INFORMATION!
   2. working on notification
 
 - **theresa-cy-ngo:**
+  1. working on trades
 
 - **zhirunn:**
   1. created accounts and basic item testing
