@@ -52,6 +52,7 @@ See under issue and wiki IMPORTANT INFORMATION!
 
 - **shuming2:**
   1. finished JUnit test for previous part
+  2. working on notification
 
 - **theresa-cy-ngo:**
 
